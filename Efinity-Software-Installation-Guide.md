@@ -39,7 +39,7 @@
 
 ## Installation
 ### Windows Installation
-#### Step 1![windows-installation-step1-1](/images/windows-installation-step1-1.jpg)
+#### Step 1 ![]([[/images/windows-installation-step1-1.jpg]])[windows-installation-step1-1](/images/windows-installation-step1-1.jpg)
 Execute the installer package by double-clicking on efinity-<version>.msi. Click Next to proceed
 ### Linux Installation
 #### Step 1
