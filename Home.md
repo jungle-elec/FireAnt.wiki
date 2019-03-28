@@ -1,4 +1,4 @@
-FireAnt Quick Start Guide
+# FireAnt Quick Start Guide
 
 ## Table of Content
 * [Introduction to FireAnt](#introduction-to-fireant)
@@ -41,6 +41,8 @@ FireAnt Quick Start Guide
 ### Downloading and Installing Efinity Software
 ### Connecting the FireAnt
 ### Programming Device
+
+[[images/windows-installation-step1-1.jpg]]
 
 ## Create your own Project
 ## Resource
