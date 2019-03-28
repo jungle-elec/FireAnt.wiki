@@ -1,3 +1,5 @@
+FireAnt Quick Start Guide
+
 ## Table of Content
 * [Introduction to FireAnt](#introduction-to-fireant)
 * [Features and Specification](#features-and-specification)
