@@ -36,8 +36,6 @@
 * Development Platform: Efinity Software (xx Licensed)
 * 
 
-# Getting Start
-
 ### Downloading and Installing Efinity Software
 ### Connecting the FireAnt
 ### Programming Device
