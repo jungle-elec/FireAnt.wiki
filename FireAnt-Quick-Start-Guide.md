@@ -1,4 +1,4 @@
-# Table of Content
+## Table of Content
 * [Introduction to FireAnt](#introduction-to-fireant)
 * [Features and Specification](#features-and-specification)
 * [Getting Start](#getting-start)
@@ -11,9 +11,9 @@
 
 ---
  
-# Introduction to FireAnt
+## Introduction to FireAnt
    
-# Features and Specification
+## Features and Specification
 
 * Efinix Trion T8 FPGA
   * 7384 LE Counts
@@ -38,10 +38,10 @@
 
 # Getting Start
 
-## Downloading and Installing Efinity Software
-## Connecting the FireAnt
-## Programming Device
+### Downloading and Installing Efinity Software
+### Connecting the FireAnt
+### Programming Device
 
-# Create your own Project
-# Resource
-# Activity Log
+## Create your own Project
+## Resource
+## Activity Log
