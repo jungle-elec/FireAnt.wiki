@@ -3,8 +3,8 @@
 * [Download Required Software](#download-required-software)
 * [Installation](#installation)
   * [Windows](#windows-installation)
-  * [Linux (Ubuntu / CentOS)](#linux-installation)
   * [USB Driver Installation](#usb-driver-installation)
+  * [Linux (Ubuntu / CentOS)](#linux-installation)
 * [Add Path for simulator](#add-path-for-simulator) (optional)
 * [What's next?](#What's next)
 
@@ -39,8 +39,30 @@
 
 ## Installation
 ### Windows Installation
-#### Step 1 [[images/windows-installation-step1-1.jpg]]
-Execute the installer package by double-clicking on efinity-<version>.msi. Click Next to proceed
+#### Step 1
+After downloading the installer package, double-clicking on the package's icon to run the installer.
+[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step1.JPG|alt=windows-installation-step1]]
+#### Step 2
+Click *"Next"* to proceed.
+[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step2.JPG|alt=windows-installation-step2]]
+#### Step 3
+Tick the checkbox for *"I accept the terms in the License Agreement"*, then click *"Next"*.
+[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step3.JPG|alt=windows-installation-step3]]
+#### Step 4
+Keeping the default installation path is preferred and make sure you have enough disk space. Then click *"Next"*.
+[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step4.JPG|alt=windows-installation-step4]]
+#### Step 5
+Press the "Install" button to begin. The installation process may take 2-3 minutes.
+[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step5-1.JPG|alt=windows-installation-step5-1]]
+[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step5-2.JPG|alt=windows-installation-step5-2]]
+#### Step 6
+After the installation process. Click *"Finish"* to close the installer.
+[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step6.JPG|alt=windows-installation-step6]]
+In order to perform
+
+### USB Driver Installation _(for windows)_
+
+
 ### Linux Installation
 #### Step 1
 ####
