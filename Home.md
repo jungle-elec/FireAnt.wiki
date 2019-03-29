@@ -42,7 +42,7 @@
 ### Connecting the FireAnt
 ### Programming Device
 
-[[images/windows-installation-step1-1.jpg]]
+[[windows-installation-step1-1.jpg]]
 
 ## Create your own Project
 ## Resource
