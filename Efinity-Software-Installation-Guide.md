@@ -3,10 +3,10 @@
 * [Download Required Software](#download-required-software)
 * [Installation](#installation)
   * [Windows](#windows-installation)
-  * [USB Driver Installation](#usb-driver-installation)
+  * [USB Driver Installation (for windows)](#usb-driver-installation-for-windows)
   * [Linux (Ubuntu / CentOS)](#linux-installation)
 * [Add Path for simulator](#add-path-for-simulator) (optional)
-* [What's next?](#What's next)
+* [What's next?](#Whats-next)
 
 
 ## Hardware and Software Requirement
@@ -61,7 +61,7 @@ Keeping the default installation path is preferred and make sure you have enough
 [[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step4.JPG|alt=windows-installation-step4]]
 
 #### Step 5
-Press the "Install" button to begin. The installation process may take 2-3 minutes.
+Press the *"Install"* button to begin. The installation process may take 2-3 minutes.
 
 [[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step5-1.JPG|alt=windows-installation-step5-1]]
 
@@ -93,15 +93,16 @@ Before running the tool, make sure only the FireAnt is connected and unplug all 
 In the menu of Zadig tool, Choose "_Options_ > _List All Devices_".
 [[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step3.JPG|alt=zadig-installation-step3]]
 
-
 #### Step 4
 Basically, windows will prepare the default FTDI driver when you plug-in the FireAnt. Therefore, try to look for the device with driver equal to FTDIBUS and USB ID equal to 0403 6014. **(WARNING: replacing wrong driver for other USB devices would cause malfunction of corresponding devices)** Next, click the up/down arrows to select **libusbK** driver as shown below and click **Replace Driver** to execute.
 
 [[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step4.JPG|alt=zadig-installation-step4]]
 
 #### Step 5
-Now open the desktop shortcut of Efinity Software to start. 
+Now open the Efinity desktop icon to start Efinity Software.
+
 [[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step5-1.JPG|alt=zadig-installation-step5-1]]
+
 In the interface of IDE. Locate and click on the Efinity Programmer icon as shown below:
 [[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step5-2.JPG|alt=zadig-installation-step5-2]]
 
@@ -114,8 +115,22 @@ In this example, the device name is _Single RS232-HS_
 
 ### Linux Installation
 #### Step 1
-####
+Simply unzip/untar the efinity package into a suitable user directory.
+```
+tar -xjvf efinity-<version>.tar.bz2
+```
 
-### Linux (Ubuntu / CentOS)
+#### Step 2
+To use the Efinity Programmer, install the included USB UDEV device manager. (i.e. /etc/udev/rules.d/...) Run the following command with root privilege:
+```
+sudo ./bin/install_usb_driver.sh
+```
+
+#### Step 3
+Run the following script to install a shortcut in _Desktop_ directory. (i.e. ~/Desktop)
+```
+./bin/install_desktop.sh
+```
+
 
 ## What's Next?
