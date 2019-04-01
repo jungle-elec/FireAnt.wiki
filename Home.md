@@ -47,16 +47,31 @@
 * 
 
 ### Downloading and Installing Efinity Software
+
 ### Connecting the FireAnt
+
 ### Programming Device
+Download [blinky.hex]() as an example and 
+
 ## Create your own Project
+You should 
+
 ### Efinity Software Graphical Interface (GUI)
+
 ### Creating New Project
+
 ### Creating New Design File (Verilog)
+
 ### Declaring Peripheral
+
 #### GPIO and GPIO Bus
+
 #### Internal Oscillator and PLL
+
 ### Automated Flow to Generate Bitstream
+
 ### Using Efinity Programmer
+
 ## Resource
+
 ## Activity Log
