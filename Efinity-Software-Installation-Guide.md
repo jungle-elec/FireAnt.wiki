@@ -37,6 +37,7 @@
 
 **To Be Updated**
 
+
 ## Installation
 ### Windows Installation
 #### Step 1
@@ -73,35 +74,43 @@ After the installation process. Click *"Finish"* to close the installer.
 
 Next step is to install USB Driver. Please noted that FireAnt uses FTDI FT232H USB transceiver to download bitstream for FPGA. The original FTDI driver (or Windows default driver) **CANNOT** be recognized by Efinity Programmer.
 
+
 ### USB Driver Installation _(for windows)_
-#### Step 1: The Efinity Programmer recommends using Zadig software to install libusbK. Download appropriate Zadig below:
+#### Step 1
+The Efinity Programmer recommends using Zadig software to install libusbK. Download appropriate Zadig below:
 
 https://zadig.akeo.ie/downloads/
 
 In this example, we choose _zadig-2.4.exe_
 [[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step1.JPG|alt=zadig-installation-step1]]
 
-#### Step 2: 
-Before running the tool, make sure only the FireAnt is connected and unplug all other FTDI devices from your PC. This would prevent you from replacing driver for unwanted device accidentally. Now double-click to execute the Zadig tool.
+#### Step 2
+Before running the tool, make sure only the FireAnt is connected and unplug all other FTDI devices from your PC. This would prevent you from replacing driver for unwanted device accidentally. Now double-click _Zadig-2.4.exe_ in your download directory to execute the Zadig tool.
 
 [[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step2.JPG|alt=zadig-installation-step2]]
 
 #### Step 3
-Basically, windows will prepare the default FTDI driver when you plug-in the FireAnt. Therefore, try to look for the device with driver equal to FTDIBUS and USB ID equal to 0403 6014. **(WARNING: replacing wrong driver for other USB devices would cause malfunction of corresponding devices)** Next, click the up/down arrows to select **libusbK** driver as shown below and click **Replace Driver** to execute.
-
+In the menu of Zadig tool, Choose "_Options_ > _List All Devices_".
 [[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step3.JPG|alt=zadig-installation-step3]]
 
+
 #### Step 4
-Now open the desktop shortcut of Efinity Software to start. 
-[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step4-1.JPG|alt=zadig-installation-step4-1]]
-In the interface of IDE. Locate and click on the Efinity Programmer icon as shown below:
-[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step4-2.JPG|alt=zadig-installation-step4-2]]
+Basically, windows will prepare the default FTDI driver when you plug-in the FireAnt. Therefore, try to look for the device with driver equal to FTDIBUS and USB ID equal to 0403 6014. **(WARNING: replacing wrong driver for other USB devices would cause malfunction of corresponding devices)** Next, click the up/down arrows to select **libusbK** driver as shown below and click **Replace Driver** to execute.
+
+[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step4.JPG|alt=zadig-installation-step4]]
 
 #### Step 5
+Now open the desktop shortcut of Efinity Software to start. 
+[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step5-1.JPG|alt=zadig-installation-step5-1]]
+In the interface of IDE. Locate and click on the Efinity Programmer icon as shown below:
+[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step5-2.JPG|alt=zadig-installation-step5-2]]
+
+#### Step 6
 The target device should be seen in the drop-down box already.
 
 In this example, the device name is _Single RS232-HS_
-[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step5.JPG|alt=zadig-installation-step5]]
+[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step6.JPG|alt=zadig-installation-step6]]
+
 
 ### Linux Installation
 #### Step 1
