@@ -8,6 +8,14 @@
   * [Connecting the FireAnt](#connecting-the-fireant)
   * [Programming Device](#programming-device)
 * [Create your own Project](#create-your-own-project)
+  * [Efinity Software Graphical Interface (GUI)](#efinity-software-graphical-interface-gui)
+  * [Creating New Project](#creating-new-project)
+  * [Creating New Design File (Verilog)](#creating-new-design-verilog)
+  * [Declaring Peripheral](#declaring-peripheral)
+    * [GPIO and GPIO Bus](#gpio-and-gpio-bus)
+    * [Internal Oscillator and PLL](#internal-oscillator-and-pll)
+  * [Automated Flow to Generate Bitstream](#automated-flow-to-generate-bitstream)
+  * [Using Efinity Programmer](#using-efinity-programmer)
 * [Resource](#resource)
 * [Activity Log](#activity-log)
 
@@ -41,9 +49,14 @@
 ### Downloading and Installing Efinity Software
 ### Connecting the FireAnt
 ### Programming Device
-
-[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step1-1.JPG|alt=windows-installation-step1-1]]
-
 ## Create your own Project
+### Efinity Software Graphical Interface (GUI)
+### Creating New Project
+### Creating New Design File (Verilog)
+### Declaring Peripheral
+#### GPIO and GPIO Bus
+#### Internal Oscillator and PLL
+### Automated Flow to Generate Bitstream
+### Using Efinity Programmer
 ## Resource
 ## Activity Log
