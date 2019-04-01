@@ -33,8 +33,6 @@
   * [iVerlog](http://iverilog.icarus.com/)
 
 ## Download Required Software
-
-
 **To Be Updated**
 
 
@@ -73,6 +71,13 @@ After the installation process. Click *"Finish"* to close the installer.
 [[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step6.JPG|alt=windows-installation-step6]]
 
 Next step is to install USB Driver. Please noted that FireAnt uses FTDI FT232H USB transceiver to download bitstream for FPGA. The original FTDI driver (or Windows default driver) **CANNOT** be recognized by Efinity Programmer.
+
+#### Command Line Scripting Setup (for windows)
+To run the Efinity tools from command line scripting interface, environment variables must be setup. Run the following command in the shell environment. (i.e. Windows PowerShell: Press **WinKey** and **X** together, then choose _Windows Powershell (Admin)_)
+```
+C:\Efinity\2018.4\bin\setup.bat
+```
+Note that this will also update the local PATH variable to include the Efinity tools directory.
 
 
 ### USB Driver Installation _(for windows)_
@@ -132,5 +137,17 @@ Run the following script to install a shortcut in _Desktop_ directory. (i.e. ~/D
 ./bin/install_desktop.sh
 ```
 
+#### Command Line Scripting Setup (for linux)
+To run the Efinity tools from command line scripting interface, environment variables must be setup. Go to your Efinity install directory and run the following command in the terminal console.
+```
+source bin/setup.bat
+```
+Note that this will also update the local PATH variable to include the Efinity tools directory.
+
+
+## Add Path for simulator
+**To Be Updated**
+
 
 ## What's Next?
+The installation is now completed. You can try to download [Demonstration Example]() or [Create your own project]()
