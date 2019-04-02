@@ -41,34 +41,34 @@
 #### Step 1
 Make sure your have [Microsoft Visual C++ 2015 x64 runtime library](https://www.microsoft.com/en-us/download/details.aspx?id=52685) installed in your system before installing Efinity Software. After downloading the Efinity Software installer package, double-clicking on the package's icon to run the installer.
 
-[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step1.JPG|alt=windows-installation-step1]]
+![windows-installation-step1](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step1.JPG)
 
 #### Step 2
 Click *"Next"* to proceed.
 
-[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step2.JPG|alt=windows-installation-step2]]
+![windows-installation-step2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step2.JPG)
 
 #### Step 3
 Tick the checkbox for *"I accept the terms in the License Agreement"*, then click *"Next"*.
 
-[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step3.JPG|alt=windows-installation-step3]]
+![windows-installation-step3](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step3.JPG)
 
 #### Step 4
 Keeping the default installation path is preferred and make sure you have enough disk space. Then click *"Next"*.
 
-[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step4.JPG|alt=windows-installation-step4]]
+![windows-installation-step4](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step4.JPG)
 
 #### Step 5
 Press the *"Install"* button to begin. The installation process may take 2-3 minutes.
 
-[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step5-1.JPG|alt=windows-installation-step5-1]]
+![windows-installation-step5-1](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step5-1.JPG)
 
-[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step5-2.JPG|alt=windows-installation-step5-2]]
+![windows-installation-step5-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step5-2.JPG)
 
 #### Step 6
 After the installation process. Click *"Finish"* to close the installer.
 
-[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step6.JPG|alt=windows-installation-step6]]
+![windows-installation-step6](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/windows-installation-step6.JPG)
 
 Next step is to install USB Driver. Please noted that FireAnt uses FTDI FT232H USB transceiver to download bitstream for FPGA. The original FTDI driver (or Windows default driver) **CANNOT** be recognized by Efinity Programmer.
 
@@ -87,35 +87,35 @@ The Efinity Programmer recommends using Zadig software to install libusbK. Downl
 https://zadig.akeo.ie/downloads/
 
 In this example, we choose _zadig-2.4.exe_
-[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step1.JPG|alt=zadig-installation-step1]]
+![zadig-installation-step1](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step1.JPG)
 
 #### Step 2
 Before running the tool, make sure only the FireAnt is connected and unplug all other FTDI devices from your PC. This would prevent you from replacing driver for unwanted device accidentally. Now double-click _Zadig-2.4.exe_ in your download directory to execute the Zadig tool.
 
-[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step2.JPG|alt=zadig-installation-step2]]
+![zadig-installation-step2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step2.JPG)
 
 #### Step 3
 In the menu of Zadig tool, Choose "_Options_ > _List All Devices_".
-[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step3.JPG|alt=zadig-installation-step3]]
+![zadig-installation-step3](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step3.JPG)
 
 #### Step 4
 Basically, windows will prepare the default FTDI driver when you plug-in the FireAnt. Therefore, try to look for the device with driver equal to FTDIBUS and USB ID equal to 0403 6014. **(WARNING: replacing wrong driver for other USB devices would cause malfunction of corresponding devices)** Next, click the up/down arrows to select **libusbK** driver as shown below and click **Replace Driver** to execute.
 
-[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step4.JPG|alt=zadig-installation-step4]]
+![zadig-installation-step4](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step4.JPG)
 
 #### Step 5
 Now open the Efinity desktop icon to start Efinity Software.
 
-[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step5-1.JPG|alt=zadig-installation-step5-1]]
+![zadig-installation-step5-1](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step5-1.JPG)
 
 In the interface of IDE. Locate and click on the Efinity Programmer icon as shown below:
-[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step5-2.JPG|alt=zadig-installation-step5-2]]
+![zadig-installation-step5-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step5-2.JPG)
 
 #### Step 6
 The target device should be seen in the drop-down box already.
 
 In this example, the device name is _Single RS232-HS_
-[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step6.JPG|alt=zadig-installation-step6]]
+![zadig-installation-step6](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/zadig-installation-step6.JPG)
 
 
 ### Linux Installation
