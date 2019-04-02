@@ -59,8 +59,9 @@ See [Installation Guide](wiki/Efinity-Software-Installation-Guide) for detail.
 ### Programming Device
 Download [blinky.hex]() as an example and 
 
+
 ## Create your own Project
-You should 
+You are now able to download custom bitstream onto your FireAnt
 
 ### Efinity Software Graphical Interface (GUI)
 
@@ -69,20 +70,28 @@ You should
 ### Creating New Design File (Verilog)
 
 ### Declaring Peripheral
+We've prepared a XML file to declare necessary GPIO and peripherals for FireAnt. Download _FireAnt.peri.xml_ in [Resource](#resource) below. To use the _FireAnt.peri.xml_, simply copy the file to the project folder. (i.e. _$EFINITY_HOME/project/<custom_project>/_). Efinity Software will read and modify the XML file for the project when Efinity Interface Designer started from graphical interface of IDE.
+
+**Noted that specifying redundant peripheral/GPIOs will cause synthesis failure. You need to manually erase  those not needed.** You can also create these peripheral for yourself. See below for detail instructions.
 
 #### GPIO and GPIO Bus
 
+
 #### Internal Oscillator and PLL
+
+
 
 ### Automated Flow to Generate Bitstream
 
 ### Using Efinity Programmer
 
 ## Resource
-- [FireAnt.peri.xml]() - FireAnt Peripheral used in Efinity Interface Designer. See [here]() for instruction.
-- [OOB_DEMO.zip]() - The Out-Of-Box Demonstration. (hex and source code).
-- [Heartbeat.zip]() - Project source for the [Getting Start]().
-- 
+_Examples in compressed folder below consist of both source code and hex bitstream._
+
+- [FireAnt.peri.xml]() - FireAnt Peripheral used in Efinity Interface Designer. See [Declaring Peripheral](#declaring-peripheral) for instruction.
+- [OOB_DEMO.zip]() - The Out-Of-Box Demonstration.
+- [blinky.zip]() - Project source for the [Programming Device](#programming-device) example.
+- [counter.zip]() - Project source for the [Create your own Project](#create-your-own-project) example. 
 
 
 ## Activity Log
