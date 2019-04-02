@@ -3,7 +3,7 @@
 ## Table of Content
 * [Introduction to FireAnt](#introduction-to-fireant)
 * [Features and Specification](#features-and-specification)
-* [Pin
+* [Pinout Diagram](#pinout-diagram)
 * [Getting Start](#getting-start)
   * [Downloading and Installing Efinity Software](#downloading-and-installing-efinity-software)
   * [Connecting the FireAnt](#connecting-the-fireant)
@@ -46,6 +46,9 @@
   * JTAG _(with exposed pin in bottom layer via external JTAG programmer)_
 * Development Platform: Efinity Software (xx Licensed)
 * 
+
+### Pinout Diagram
+[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/FireAnt_PinoutDiagram.png|alt=FireAnt-PinoutDiagram]]
 
 ### Downloading and Installing Efinity Software
 See [Installation Guide](wiki/Efinity-Software-Installation-Guide) for detail.
