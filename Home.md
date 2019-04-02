@@ -3,6 +3,7 @@
 ## Table of Content
 * [Introduction to FireAnt](#introduction-to-fireant)
 * [Features and Specification](#features-and-specification)
+* [Pin
 * [Getting Start](#getting-start)
   * [Downloading and Installing Efinity Software](#downloading-and-installing-efinity-software)
   * [Connecting the FireAnt](#connecting-the-fireant)
@@ -75,5 +76,10 @@ You should
 ### Using Efinity Programmer
 
 ## Resource
+- [FireAnt.peri.xml]() - FireAnt Peripheral used in Efinity Interface Designer. See [here]() for instruction.
+- [OOB_DEMO.zip]() - The Out-Of-Box Demonstration. (hex and source code).
+- [Heartbeat.zip]() - Project source for the [Getting Start]().
+- 
+
 
 ## Activity Log
