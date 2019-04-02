@@ -48,16 +48,27 @@
 * 
 
 ### Pinout Diagram
-[[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/FireAnt_PinoutDiagram.png|alt=FireAnt-PinoutDiagram]]
+
+<img src="https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/FireAnt_PinoutDiagram.png" width="500">
+
+## Getting Start
 
 ### Downloading and Installing Efinity Software
 See [Installation Guide](wiki/Efinity-Software-Installation-Guide) for detail.
 
 ### Connecting the FireAnt
-
+To be updated.
 
 ### Programming Device
-Download [blinky.hex]() as an example and 
+Connect the FireAnt as previous step. Download [blinky.hex]() as an example. Make sure the USB Target is correct in _Configuration_. Click on _Select Image File_ button [[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/efinity-programmer-select-image-file.png|alt=efinity-programmer-select-image-file]] next to _Image_ text box. Then choose _blinky.hex_ in your download directory and tap on _Start Program_ button.
+
+![programming-device-step1-1](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/programming-device-step1-1.png)
+
+![programming-device-step1-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/programming-device-step1-2.png)
+
+When the programming process complete. The FireAnt should reset and run the freshly downloaded image automatically as shown below.
+
+![blinky](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/blinky.gif)
 
 
 ## Create your own Project
