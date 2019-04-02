@@ -47,8 +47,10 @@
 * 
 
 ### Downloading and Installing Efinity Software
+See [Installation Guide](#Efinity-Software-Installation-Guide) for detail.
 
 ### Connecting the FireAnt
+
 
 ### Programming Device
 Download [blinky.hex]() as an example and 
