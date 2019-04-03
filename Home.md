@@ -81,14 +81,26 @@ You are now able to download custom bitstream onto your FireAnt
 ### Creating New Design File (Verilog)
 
 ### Declaring Peripheral
+
+#### Using Existing XML File
 We've prepared a XML file to declare necessary GPIO and peripherals for FireAnt. Download _FireAnt.peri.xml_ in [Resource](#resource) below. To use the _FireAnt.peri.xml_, simply copy the file to the project folder. (i.e. _$EFINITY_HOME/project/<custom_project>/_). Efinity Software will read and modify the XML file for the project when Efinity Interface Designer started from graphical interface of IDE.
 
-**Noted that specifying redundant peripheral/GPIOs will cause synthesis failure. You need to manually erase  those not needed.** You can also create these peripheral for yourself. See below for detail instructions.
+**Noted that specifying redundant peripheral/GPIOs will cause synthesis failure. You need to manually erase  those not needed.** You can also create these peripheral for your own purpose. See below for detail instructions.
 
 #### GPIO and GPIO Bus
 
 
+
+
+
+
+
 #### Internal Oscillator and PLL
+
+
+
+
+
 
 
 
