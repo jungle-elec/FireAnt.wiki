@@ -60,7 +60,7 @@ See [Installation Guide](wiki/Efinity-Software-Installation-Guide) for detail.
 To be updated.
 
 ### Programming Device
-Connect the FireAnt as previous step. Download [blinky.hex]() as an example. Make sure the USB Target is correct in _Configuration_. Click on _Select Image File_ button [[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/efinity-programmer-select-image-file.png|alt=efinity-programmer-select-image-file]] next to _Image_ text box. Then choose _blinky.hex_ in your download directory and tap on _Start Program_ button.
+Connect the FireAnt as previous step. Download [blinky.hex](https://github.com/tommy-leung/FireAnt/blob/master/examples/blinky/outflow/blinky.hex) as an example. Make sure the USB Target is correct in _Configuration_. Click on _Select Image File_ button [[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/efinity-programmer-select-image-file.png|alt=efinity-programmer-select-image-file]] next to _Image_ text box. Then choose _blinky.hex_ in your download directory and tap on _Start Program_ button.
 
 ![programming-device-step1-1](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/programming-device-step1-1.png)
 
@@ -113,7 +113,7 @@ _Examples in compressed folder below consist of both source code and hex bitstre
 
 - [FireAnt.peri.xml]() - FireAnt Peripheral used in Efinity Interface Designer. See [Declaring Peripheral](#declaring-peripheral) for instruction.
 - [OOB_DEMO.zip]() - The Out-Of-Box Demonstration.
-- [blinky.zip]() - Project source for the [Programming Device](#programming-device) example.
+- [blinky.zip](https://github.com/tommy-leung/FireAnt/blob/master/examples/blinky.zip) - Project source for the [Programming Device](#programming-device) example.
 - [counter.zip]() - Project source for the [Create your own Project](#create-your-own-project) example. 
 
 
