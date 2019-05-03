@@ -113,7 +113,7 @@ _Examples in compressed folder below consist of both source code and hex bitstre
 
 - [FireAnt.peri.xml]() - FireAnt Peripheral used in Efinity Interface Designer. See [Declaring Peripheral](#declaring-peripheral) for instruction.
 - [OOB_DEMO.zip]() - The Out-Of-Box Demonstration.
-- [blinky.zip](/examples/blinky.zip) - Project source for the [Programming Device](#programming-device) example.
+- []/examples/blinky.zip]] - Project source for the [Programming Device](#programming-device) example.
 - [counter.zip]() - Project source for the [Create your own Project](#create-your-own-project) example. 
 
 
