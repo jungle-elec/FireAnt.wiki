@@ -12,9 +12,7 @@
   * [Creating New Project](#creating-new-project)
   * [Creating New Design File (Verilog)](#creating-new-design-verilog)
   * [Declaring Peripheral](#declaring-peripheral)
-    * [GPIO and GPIO Bus](#gpio-and-gpio-bus)
-    * [Internal Oscillator](#internal-oscillator)
-    * [Phase Locked Loop (PLL)](#phase-locked-loop-pll)
+    * [Importing from Existing XML File](#importing-from-existing-xml-file)
   * [Automated Flow to Generate Bitstream](#automated-flow-to-generate-bitstream)
   * [Using Efinity Programmer](#using-efinity-programmer)
 * [Resource](#resource)
@@ -79,40 +77,36 @@ You are now able to download custom bitstream onto your FireAnt. Project *blinky
 It's time to try creating your own project. In this example, we will create the out-of-box demo project (which is a binary counter) from scratch. Firstly, start Efinity Software.
 
 ### Creating New Project
+Click ***File*** > ***Create Project***. 
 
+![creating-new-project-step1-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/creating-new-project-step1-1.JPG)
 
-![programming-device-step1-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/creating-new-project-step1-1.JPG)
+Keep the default project directory and change the name to _counter_. Then click ***OK***.
 
-![programming-device-step1-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/creating-new-project-step1-2.JPG)
+![creating-new-project-step1-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/creating-new-project-step1-2.JPG)
+
+A blank project is created. You can now add various designs into the project.
 
 ### Creating New Design File (Verilog)
+In the project viewer, right click on the ***Design*** group. Choose ***Create***.
+
+![creating-new-design-file-step1-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/creating-new-design-file-step1-1.JPG)
+
+Input *counter* for the file name. Then click ***OK***. The verilog design file (counter.v) is created under the project. Double-click on ***counter.v*** to start code editor.
+
+![creating-new-design-file-step1-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/creating-new-design-file-step1-2.JPG)
 
 ### Declaring Peripheral
+Before start coding, we would like to first declare the peripherals and modules such as GPIO/GPIO Bus, internal oscillator and Phase Locked Loop (PLL). 
 
-#### Using Existing XML File
-We've prepared a XML file to declare necessary GPIO and peripherals for FireAnt. Download _FireAnt.peri.xml_ in [Resource](#resource) below. To use the _FireAnt.peri.xml_, simply copy the file to the project folder. (i.e. _$EFINITY_HOME/project/<custom_project>/_). Efinity Software will read and modify the XML file for the project when Efinity Interface Designer started from graphical interface of IDE.
+#### Importing from Existing XML File
+We've prepared a XML file to declare necessary GPIO and peripherals for FireAnt. Download _counter.peri.xml_ in [Resource](#resource) below. To import existing xml file _counter.peri.xml_, simply copy the file to the project folder. (i.e. _$EFINITY_HOME/project/<custom_project>/_). Efinity Software will read and modify the XML file for the project when Efinity Interface Designer started from graphical interface of IDE.
 
-**Noted that specifying redundant peripheral/GPIOs will cause synthesis failure. You need to manually erase  those not needed.** You can also create these peripheral for your own purpose. See below for detail instructions.
+![importing-from-existing-xml-file-step1-1](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/importing-from-existing-xml-file-step1-1.JPG)
 
-#### GPIO and GPIO Bus
+![importing-from-existing-xml-file-step1-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/importing-from-existing-xml-file-step1-2.JPG)
 
-
-
-
-
-
-
-#### Internal Oscillator
-
-
-#### Phase Locked Loop (PLL)
-
-
-
-
-
-
-
+**In [Resource](#resource), there is general peripheral xml file _FireAnt.peri.xml_ which specify all available modules. However, over-specifying redundant peripheral/GPIOs will cause synthesis failure. You need to manually erase for those not needed.** You can also create or modify these peripherals and modules in ***Efinity Interface Designer*** for your own purpose.
 
 ### Automated Flow to Generate Bitstream
 
@@ -121,10 +115,11 @@ We've prepared a XML file to declare necessary GPIO and peripherals for FireAnt.
 ## Resource
 _Examples in compressed folder below consist of both source code and hex bitstream._
 
-- [FireAnt.peri.xml]() - FireAnt Peripheral used in Efinity Interface Designer. See [Declaring Peripheral](#declaring-peripheral) for instruction.
-- [OOB_DEMO.zip]() - The Out-Of-Box Demonstration.
 - [blinky.zip](https://github.com/tommy-leung/FireAnt/blob/master/examples/blinky.zip) - Project source for the [Programming Device](#programming-device) example.
-- [counter.zip]() - Project source for the [Create your own Project](#create-your-own-project) example. 
+- [blinky.hex](https://github.com/tommy-leung/FireAnt/blob/master/examples/blinky/outflow/blinky.hex) - Image for project *blinky*.
+- [counter.zip]() - Project source for the [Create your own Project](#create-your-own-project) example.
+- [counter.peri.xml]() - Peripheral declaration file for project counter.
+- [FireAnt.peri.xml]() - FireAnt Peripheral used in Efinity Interface Designer. See [Declaring Peripheral](#declaring-peripheral) for instruction.
 
 
 ## Activity Log
