@@ -13,6 +13,7 @@
   * [Creating New Design File (Verilog)](#creating-new-design-verilog)
   * [Declaring Peripheral](#declaring-peripheral)
     * [Importing from Existing XML File](#importing-from-existing-xml-file)
+  * [Coding](#coding)
   * [Automated Flow to Generate Bitstream](#automated-flow-to-generate-bitstream)
   * [Using Efinity Programmer](#using-efinity-programmer)
 * [Resource](#resource)
@@ -104,11 +105,31 @@ Before start coding, we would like to first declare the peripherals and modules 
 #### Importing from Existing XML File
 We've prepared a XML file to declare necessary GPIO and peripherals for FireAnt. Download _counter.peri.xml_ in [Resource](#resource) below. To import existing xml file _counter.peri.xml_, simply copy the file to the project folder. (i.e. _$EFINITY_HOME/project/<custom_project>/_). Efinity Software will read and modify the XML file for the project when Efinity Interface Designer started from graphical interface of IDE.
 
+#### Step 1
+Copy _counter.peri.xml_ from your download directory to the project folder.
 ![importing-from-existing-xml-file-step1-1](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/importing-from-existing-xml-file-step1-1.JPG)
 
+#### Step 2
+In Efinity Software GUI, start Interface Designer.
 ![importing-from-existing-xml-file-step1-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/importing-from-existing-xml-file-step1-2.JPG)
 
+#### Step 3
+3.1 Click ***Check Design***
+![importing-from-existing-xml-file-step3-1](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/importing-from-existing-xml-file-step3-1.JPG)
+
+3.2 Click ***Generate Efinity Constraint Files***
+![importing-from-existing-xml-file-step3-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/importing-from-existing-xml-file-step3-2.JPG)
+
+3.3 Click ***Generate Report***
+![importing-from-existing-xml-file-step3-3](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/importing-from-existing-xml-file-step3-3.JPG)
+
+Close Efinity Interface Designer if not issue found.
+
+
+
 **In [Resource](#resource), there is general peripheral xml file _FireAnt.peri.xml_ which specify all available modules. However, over-specifying redundant peripheral/GPIOs will cause synthesis failure. You need to manually erase for those not needed.** You can also create or modify these peripherals and modules in ***Efinity Interface Designer*** for your own purpose.
+
+### Coding
 
 ### Automated Flow to Generate Bitstream
 
