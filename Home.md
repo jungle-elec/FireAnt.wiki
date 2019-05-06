@@ -117,9 +117,9 @@ _Examples in compressed folder below consist of both source code and hex bitstre
 
 - [blinky.zip](https://github.com/tommy-leung/FireAnt/blob/master/examples/blinky.zip) - Project source for the [Programming Device](#programming-device) example.
 - [blinky.hex](https://github.com/tommy-leung/FireAnt/blob/master/examples/blinky/outflow/blinky.hex) - Image for project *blinky*.
-- [counter.zip]() - Project source for the [Create your own Project](#create-your-own-project) example.
-- [counter.peri.xml]() - Peripheral declaration file for project counter.
-- [FireAnt.peri.xml]() - FireAnt Peripheral used in Efinity Interface Designer. See [Declaring Peripheral](#declaring-peripheral) for instruction.
+- [counter.zip](https://github.com/tommy-leung/FireAnt/blob/master/examples/counter.zip) - Project source for the [Create your own Project](#create-your-own-project) example.
+- [counter.peri.xml](https://github.com/tommy-leung/FireAnt/blob/master/examples/counter/counter.peri.xml) - Peripheral declaration file for project counter.
+- [FireAnt.peri.xml](https://github.com/tommy-leung/FireAnt/blob/master/examples/FireAnt.peri.xml) - FireAnt Peripheral used in Efinity Interface Designer. See [Declaring Peripheral](#declaring-peripheral) for instruction.
 
 
 ## Activity Log
