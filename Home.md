@@ -90,11 +90,13 @@ A blank project is created. You can now add various designs into the project.
 ### Creating New Design File (Verilog)
 In the project viewer, right click on the ***Design*** group. Choose ***Create***.
 
-![creating-new-design-file-step1-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/creating-new-design-file-step1-1.JPG)
+![creating-new-design-file-step1-1](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/creating-new-design-file-step1-1.JPG)
 
 Input *counter* for the file name. Then click ***OK***. The verilog design file (counter.v) is created under the project. Double-click on ***counter.v*** to start code editor.
 
 ![creating-new-design-file-step1-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/creating-new-design-file-step1-2.JPG)
+
+![creating-new-design-file-step1-3](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/creating-new-design-file-step1-3.JPG)
 
 ### Declaring Peripheral
 Before start coding, we would like to first declare the peripherals and modules such as GPIO/GPIO Bus, internal oscillator and Phase Locked Loop (PLL). 
