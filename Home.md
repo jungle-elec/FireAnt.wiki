@@ -61,13 +61,15 @@ Connect the FireAnt to PC using micro-USB cable. Open ***Efinity Programmer*** a
 ![programming-device-step1-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/zadig-installation-step6.JPG)
 
 ### Programming Device
-Download [blinky.hex](https://github.com/tommy-leung/FireAnt/blob/master/examples/blinky/outflow/blinky.hex) as an example. Click on ***Select Image File*** button [[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/efinity-programmer-select-image-file.JPG|alt=efinity-programmer-select-image-file]] next to ***Image*** text box. Then choose _blinky.hex_ in your download directory and tap on ***Start Program*** button.
+Download [blinky.hex](https://github.com/tommy-leung/FireAnt/blob/master/examples/blinky/outflow/blinky.hex) as an example. Click on ***Select Image File*** button [[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/efinity-programmer-select-image-file.JPG|alt=efinity-programmer-select-image-file]] next to ***Image*** text box. 
 
 ![programming-device-step1-1](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/programming-device-step1-1.JPG)
 
+Then choose _blinky.hex_ in your download directory and tap on ***Start Program*** button.
+
 ![programming-device-step1-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/programming-device-step1-2.JPG)
 
-When the programming process complete. The FireAnt should reset and run the freshly downloaded image automatically as shown below.
+When the programming process complete. The FireAnt should reset and reload the freshly downloaded image automatically as shown below.
 
 ![blinky](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/blinky.gif)
 
