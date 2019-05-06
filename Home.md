@@ -63,11 +63,11 @@ Download [blinky.hex](https://github.com/tommy-leung/FireAnt/blob/master/example
 
 ![programming-device-step1-1](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/programming-device-step1-1.JPG)
 
-Then choose _blinky.hex_ in your download directory and tap on ***Start Program*** button.
+Locate and choose _blinky.hex_ in your download directory, then click ***Open***. When return to Efinity Programmer. Tap on ***Start Program*** button to begin programming.
 
 ![programming-device-step1-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/programming-device-step1-2.JPG)
 
-When the programming process complete. The FireAnt should reset and reload the freshly downloaded image automatically as shown below.
+The programming process last for less than 1 minute. When it completes, the FireAnt resets and reload with the freshly downloaded image automatically as shown below.
 
 ![blinky](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/blinky.gif)
 
