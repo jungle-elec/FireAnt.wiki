@@ -125,7 +125,7 @@ In Efinity Software GUI, start Interface Designer.
 
 Close Efinity Interface Designer if not issue found.
 
-<!-- **In [Resource](#resource), there is general peripheral xml file _FireAnt.peri.xml_ which specify all available modules. However, over-specifying redundant peripheral/GPIOs will cause synthesis failure. You need to manually erase for those not needed.** You can also create or modify these peripherals and modules in ***Efinity Interface Designer*** for your own purpose. -->
+``**In [Resource](#resource), there is general peripheral xml file _FireAnt.peri.xml_ which specify all available modules. However, over-specifying redundant peripheral/GPIOs will cause synthesis failure. You need to manually erase for those not needed.** You can also create or modify these peripherals and modules in ***Efinity Interface Designer*** for your own purpose.``
 
 ### Coding
 
