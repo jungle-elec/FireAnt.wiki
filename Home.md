@@ -14,7 +14,8 @@
   * [Creating New Design File (Verilog)](#creating-new-design-verilog)
   * [Declaring Peripheral](#declaring-peripheral)
     * [GPIO and GPIO Bus](#gpio-and-gpio-bus)
-    * [Internal Oscillator and PLL](#internal-oscillator-and-pll)
+    * [Internal Oscillator](#internal-oscillator)
+    * [Phase Locked Loop (PLL)](#phase-locked-loop-(pll))
   * [Automated Flow to Generate Bitstream](#automated-flow-to-generate-bitstream)
   * [Using Efinity Programmer](#using-efinity-programmer)
 * [Resource](#resource)
@@ -73,13 +74,17 @@ When the programming process complete. The FireAnt should reset and reload the f
 
 ![blinky](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/blinky.gif)
 
+You are now able to download custom bitstream onto your FireAnt. Project *blinky* can be found in [Resource](#resource) below for your reference.
 
 ## Create your own Project
-You are now able to download custom bitstream onto your FireAnt
-
-### Efinity Software Graphical Interface (GUI)
+It's time to try creating your own project. In this example, we will create the out-of-box demo project (which is a binary counter) from scratch. Firstly, start Efinity Software.
 
 ### Creating New Project
+
+
+![programming-device-step1-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/creating-new-project-step1-1.JPG)
+
+![programming-device-step1-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/creating-new-project-step1-2.JPG)
 
 ### Creating New Design File (Verilog)
 
@@ -98,7 +103,10 @@ We've prepared a XML file to declare necessary GPIO and peripherals for FireAnt.
 
 
 
-#### Internal Oscillator and PLL
+#### Internal Oscillator
+
+
+#### Phase Locked Loop (PLL)
 
 
 
