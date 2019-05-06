@@ -57,15 +57,15 @@
 See [Installation Guide](wiki/Efinity-Software-Installation-Guide) for detail. 
 
 ### Connecting the FireAnt
-Connect the FireAnt to PC using micro-USB cable. Open ***Infinity Programmer*** and make sure the USB Target is correct in ***Configuration***. You should be able to see the device name in ***USB Target*** (_Single RS232-HS_). If not, try clicking refresh button nearby.
+Connect the FireAnt to PC using micro-USB cable. Open ***Efinity Programmer*** and make sure the USB Target is correct in ***Configuration***. You should be able to see the device name in ***USB Target*** (_Single RS232-HS_). If not, try clicking refresh button on the right hand side.
 ![programming-device-step1-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/zadig-installation-step6.JPG)
 
 ### Programming Device
-Download [blinky.hex](https://github.com/tommy-leung/FireAnt/blob/master/examples/blinky/outflow/blinky.hex) as an example. Click on ***Select Image File*** button [[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/efinity-programmer-select-image-file.png|alt=efinity-programmer-select-image-file]] next to ***Image*** text box. Then choose _blinky.hex_ in your download directory and tap on ***Start Program*** button.
+Download [blinky.hex](https://github.com/tommy-leung/FireAnt/blob/master/examples/blinky/outflow/blinky.hex) as an example. Click on ***Select Image File*** button [[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/efinity-programmer-select-image-file.JPG|alt=efinity-programmer-select-image-file]] next to ***Image*** text box. Then choose _blinky.hex_ in your download directory and tap on ***Start Program*** button.
 
-![programming-device-step1-1](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/programming-device-step1-1.png)
+![programming-device-step1-1](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/programming-device-step1-1.JPG)
 
-![programming-device-step1-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/programming-device-step1-2.png)
+![programming-device-step1-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/programming-device-step1-2.JPG)
 
 When the programming process complete. The FireAnt should reset and run the freshly downloaded image automatically as shown below.
 
