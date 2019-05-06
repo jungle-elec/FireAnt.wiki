@@ -111,7 +111,7 @@ Copy _counter.peri.xml_ from your download directory to the project folder.
 
 #### Step 2
 In Efinity Software GUI, start Interface Designer.
-![importing-from-existing-xml-file-step1-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/importing-from-existing-xml-file-step1-2.JPG)
+![importing-from-existing-xml-file-step2-1](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/importing-from-existing-xml-file-step2-1.JPG)
 
 #### Step 3
 3.1 Click ***Check Design***
