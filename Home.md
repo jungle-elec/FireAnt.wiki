@@ -131,7 +131,7 @@ Close Efinity Interface Designer if not issue found.
 
 ### Coding
 
-``verilog
+```verilog
 module counter(LED, BTN, pll_inst1_RSTN, pll_inst1_LOCKED, pll_inst1_CLKOUT0);
 
 localparam LED_COUNT = 4;
@@ -220,7 +220,7 @@ begin
 	end
 end
 endmodule
-``
+```
 
 ### Automated Flow to Generate Bitstream
 
