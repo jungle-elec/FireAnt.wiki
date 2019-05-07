@@ -10,7 +10,7 @@
   * [Programming Device](#programming-device)
 * [Create your own Project](#create-your-own-project)
   * [Creating New Project](#creating-new-project)
-  * [Creating New Design File (Verilog)](#creating-new-design-verilog)
+  * [Creating New Design File](#creating-new-design)
   * [Declaring Peripheral](#declaring-peripheral)
     * [Importing from Existing XML File](#importing-from-existing-xml-file)
   * [Coding](#coding)
@@ -87,7 +87,7 @@ Keep the default project directory and change the name to _counter_. Then click 
 
 A blank project is created. You can now add various designs into the project.
 
-### Creating New Design File (Verilog)
+### Creating New Design File
 In the project viewer, right click on the ***Design*** group. Choose ***Create***.
 
 ![creating-new-design-file-step1-1](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/creating-new-design-file-step1-1.JPG)
@@ -230,6 +230,8 @@ After writing the HDL and before generating bitstream, we have to synthesize our
 The automated process takes around 1-2 minutes (depending on design). When the process completed, a green tick appears on top right hand corner of corresponding button. If the process failed, a red cross will show up.
 
 ![automated-flow-to-generate-bitstream-step1-2.png](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/automated-flow-to-generate-bitstream-step1-2.png)
+
+The generated bitstream file is stored in _$PROJECT_DIR/outflow/counter.hex_.
 
 ### Using Efinity Programmer
 
