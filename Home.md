@@ -130,6 +130,7 @@ Close Efinity Interface Designer if not issue found.
 
 
 ### Coding
+Return to code editor. Copy the following code and paste onto _counter.v_.
 
 ```verilog
 module counter(LED, BTN, pll_inst1_RSTN, pll_inst1_LOCKED, pll_inst1_CLKOUT0);
@@ -183,7 +184,7 @@ begin
 		end
 		else
 		begin
-			btn0_debounce <= btn0_debounce + 8'd1;
+			btn0_debounce <= btn0_debounce + 6'd1;
 		end
 	end
 	else
@@ -194,7 +195,7 @@ begin
 			shift_counter <= shift_counter < 3'd7 ? shift_counter + 3'd1 : 3'd7;
 		end
 				
-		btn0_debounce <= 8'd0;
+		btn0_debounce <= 6'd0;
 	end
 
 	if (BTN[1] == 1'b0)
@@ -205,7 +206,7 @@ begin
 		end
 		else
 		begin
-			btn1_debounce <= btn1_debounce + 8'd1;
+			btn1_debounce <= btn1_debounce + 6'd1;
 		end
 	end
 	else
@@ -216,15 +217,24 @@ begin
 			shift_counter <= shift_counter > 3'd0 ? shift_counter - 3'd1 : 3'd0; 
 		end
 				
-		btn1_debounce <= 8'd0;
+		btn1_debounce <= 6'd0;
 	end
 end
 endmodule
 ```
 
 ### Automated Flow to Generate Bitstream
+After writing the HDL and before generating bitstream, we have to synthesize our design and perform placement & routing. (We skip simulation to verify model behavior in this example). Efinity Software offers an automated flow control to run all process in 1-click. Just make sure the ***Toggle Automated*** button (top right hand corner of dashboard) is ON as below, then click the ***Synthesis*** (leftmost) button.
+
+![automated-flow-to-generate-bitstream-step1-1.png](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/automated-flow-to-generate-bitstream-step1-1.png)
+
+The automated process takes around 1-2 minutes (depending on design). When the process completed, a green tick appears on top right hand corner of corresponding button. If the process failed, a red cross will show up.
+
+![automated-flow-to-generate-bitstream-step1-2.png](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/automated-flow-to-generate-bitstream-step1-2.png)
 
 ### Using Efinity Programmer
+
+Follow the instruction in [Programming Device](#programming-device) guide to download the bitstream onto FireAnt.
 
 ## Resource
 _Examples in compressed folder below consist of both source code and hex bitstream._
