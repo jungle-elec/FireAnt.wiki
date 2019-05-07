@@ -10,7 +10,7 @@
   * [Programming Device](#programming-device)
 * [Create your own Project](#create-your-own-project)
   * [Creating New Project](#creating-new-project)
-  * [Creating New Design File (Verilog)](#creating-new-design-(verilog))
+  * [Creating New Design File (Verilog)](#creating-new-design-verilog)
   * [Declaring Peripheral](#declaring-peripheral)
     * [Importing from Existing XML File](#importing-from-existing-xml-file)
   * [Coding](#coding)
