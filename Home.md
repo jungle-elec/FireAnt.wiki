@@ -43,8 +43,7 @@
 * Programming Interface:
   * USB 2.0 Hi-Speed(480Mb/s)
   * JTAG _(with exposed pin in bottom layer via external JTAG programmer)_
-* Development Platform: Efinity Software (xx Licensed)
-* 
+* Development Platform: Efinity Software 2018.4.285
 
 ### Pinout Diagram
 
