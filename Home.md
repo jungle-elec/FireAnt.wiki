@@ -231,7 +231,7 @@ The automated process takes around 1-2 minutes (depending on design). When the p
 
 ![automated-flow-to-generate-bitstream-step1-2.png](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/automated-flow-to-generate-bitstream-step1-2.png)
 
-The generated bitstream file is stored in _$PROJECT_DIR/outflow/counter.hex_.
+The generated bitstream file is stored in _$EFINITY_HOME/project/counter/outflow/counter.hex_.
 
 ### Using Efinity Programmer
 
