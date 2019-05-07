@@ -10,7 +10,7 @@
   * [Programming Device](#programming-device)
 * [Create your own Project](#create-your-own-project)
   * [Creating New Project](#creating-new-project)
-  * [Creating New Design File](#creating-new-design)
+  * [Creating New Design File (Verilog)](#creating-new-design-file-verilog)
   * [Declaring Peripheral](#declaring-peripheral)
     * [Importing from Existing XML File](#importing-from-existing-xml-file)
   * [Coding](#coding)
@@ -87,7 +87,7 @@ Keep the default project directory and change the name to _counter_. Then click 
 
 A blank project is created. You can now add various designs into the project.
 
-### Creating New Design File
+### Creating New Design File (Verilog)
 In the project viewer, right click on the ***Design*** group. Choose ***Create***.
 
 ![creating-new-design-file-step1-1](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/creating-new-design-file-step1-1.JPG)
