@@ -22,12 +22,8 @@
 ---
  
 ## Introduction to FireAnt
-FireAnt is an affordable USB thumb size breakout board, hands on FPGA board Empowered by Trion T8 make 
+FireAnt is an affordable USB thumb size breakout board. Empowering by Efinix Trion T8, FireAnt is ready to go with a PC and no extra components Breadboard friendly to allow quick application with sensors, peripherals or other interfaces. It comes with header pre-soldered or unsoldered version for quicker hands-on prototyping. It is also an ideal platform for manufacturers and digital design students to engage projects with new Efinix platform.
 
-
-An affordable USB thumb size breakout board using Efinix T8 FPGA. breadboard-compatible empower hobbyist and FPGA beginners 
-
-1st board with Efinix Trion FPGA and comes with Efinity IDE solder or unsoldered version - ready to go with a PC and no extra components Breadboard friendly to allow quick application with sensors, peripherals or other interfaces For hobbyist, students learning digital design or manufacturers prototyping with new Efinix platform"
 
 ## Features and Specification
 
