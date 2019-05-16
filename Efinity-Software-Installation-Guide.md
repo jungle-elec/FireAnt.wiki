@@ -148,13 +148,13 @@ Note that this will also update the local PATH variable to include the Efinity t
 ## Add Path for simulator
 **To Be Updated**
 Efinix has verified three simulators which is compatible to Efinity Software generated Verilog netlist files. They are:
-- Incisive Enterprise Simulator&copy;.  Incisive has robust Verilog language support as well as excellent simulation runtime. See Cadence documention for details.
-- QuestaSim&copy;.  QuestaSim has robust Verilog language support as well as the best simulation runtime.  See Mentor Graphics documention for details.
+- Incisive Enterprise Simulator&reg;.  Incisive has robust Verilog language support as well as excellent simulation runtime. See Cadence documention for details.
+- QuestaSim&reg;.  QuestaSim has robust Verilog language support as well as the best simulation runtime.  See Mentor Graphics documention for details.
 - iVerilog.  For small designs or prototyping, this free open-source utility may fit your needs.  iVerilog is available in Ubuntu, CentOS, and other Linux repositories, or freely downloadable from the web. Windows versions can be downloaded from http://bleyer.org/icarus/
 
 However, they are not explicitly integrated with Efinity Software. To simulate a post-synthesis Verilog netlist, include the following library path as a resource in the 3rd party simulator:
 
-<Efinity top-level path>/sim_models/verilog
+/<Efinity top-level path/>/sim_models/verilog
 
 
 ## What's Next?
