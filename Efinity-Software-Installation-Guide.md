@@ -158,4 +158,4 @@ Note that these simulators not explicitly integrated with Efinity Software. To s
 ```
 
 ## What's Next?
-The installation is now completed. You can try to download [Demonstration Example]() or [Create your own Project](wiki/Home)
+The installation is now completed. You can try to download [Demonstration Example]() or [Create your own Project](wiki)
