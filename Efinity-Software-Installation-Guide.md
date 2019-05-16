@@ -5,7 +5,7 @@
   * [Windows](#windows-installation)
   * [USB Driver Installation (for windows)](#usb-driver-installation-for-windows)
   * [Linux (Ubuntu / CentOS)](#linux-installation)
-* [Add Path for simulator](#add-path-for-simulator) (optional)
+* [Add Path to simulator](#add-path-to-simulator) (optional)
 * [What's next?](#Whats-next)
 
 
