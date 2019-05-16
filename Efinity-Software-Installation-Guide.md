@@ -154,7 +154,7 @@ Efinix has verified three simulators which is compatible to Efinity Software gen
 
 However, they are not explicitly integrated with Efinity Software. To simulate a post-synthesis Verilog netlist, include the following library path as a resource in the 3rd party simulator:
 
-/<Efinity top-level path/>/sim_models/verilog
+&lt;Efinity top-level path&gt;/sim_models/verilog
 
 
 ## What's Next?
