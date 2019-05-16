@@ -106,6 +106,8 @@ Before start coding, we would like to first declare the peripherals and modules 
 #### Importing from Existing XML File
 We've prepared a XML file to declare necessary GPIO and peripherals for FireAnt. Download _counter.peri.xml_ in [Resource](#resource) below. To import existing xml file _counter.peri.xml_, simply copy the file to the project folder. (i.e. _$EFINITY_HOME/project/<custom_project>/_). Efinity Software will read and modify the XML file for the project when Efinity Interface Designer started from graphical interface of IDE.
 
+> Note that editing the XML file is an advanced method to declaring peripherals. Any incorrect declaration will lead to synthesize failure. We import from existing XML file in this example because of ease of demonstration. You are advised to create or modify these peripherals and modules in ***Efinity Interface Designer*** only.
+
 #### Step 1
 Copy _counter.peri.xml_ from your download directory to the project folder.
 ![importing-from-existing-xml-file-step1-1](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/importing-from-existing-xml-file-step1-1.JPG)
@@ -127,7 +129,7 @@ In Efinity Software GUI, start Interface Designer.
 Close Efinity Interface Designer if not issue found.
 
 
-> There is a generic peripheral xml file _FireAnt.peri.xml_ which specify all available modules in [Resource](#resource) zone. Please note that over-specifying redundant peripheral/GPIOs will cause synthesis failure. When using the _FireAnt.peri.xml_, you have to manually erase peripherals that are not used. You can also create or modify these peripherals and modules in ***Efinity Interface Designer*** for your own purpose.
+> There is a generic peripheral xml file _FireAnt.peri.xml_ which specify all available modules in [Resource](#resource) zone. Please note that over-specifying redundant peripheral/GPIOs will cause synthesis failure. When using the _FireAnt.peri.xml_, you have to manually erase peripherals that are not used. You are advised to create or modify these peripherals and modules in ***Efinity Interface Designer*** for your own purpose.
 
 
 ### Coding
