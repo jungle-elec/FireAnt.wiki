@@ -54,7 +54,7 @@ FireAnt is an affordable USB thumb size breakout board. Empowering by Efinix Tri
 ## Getting Start
 
 ### Downloading and Installing Efinity Software
-See [Installation Guide](wiki/Efinity-Software-Installation-Guide) for detail. 
+See [Installation Guide](Efinity-Software-Installation-Guide) for detail. 
 
 ### Connecting the FireAnt
 Connect the FireAnt to PC using micro-USB cable. Open ***Efinity Programmer*** and make sure the USB Target is correct in ***Configuration***. You should be able to see the device name in ***USB Target*** (_Single RS232-HS_). If not, try clicking refresh button on the right hand side.
