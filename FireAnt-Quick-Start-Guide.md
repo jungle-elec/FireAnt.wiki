@@ -76,7 +76,9 @@ The programming process last for less than 1 minute. When it completes, the Fire
 You are now able to download custom bitstream onto your FireAnt. The source of project *blinky* can be found in [Resource](#resource) below for your reference.
 
 ## Create your own Project
-It's time to try creating your own project. In this example, we will create the out-of-box demo project (which is a binary counter) from scratch. Firstly, start Efinity Software.
+It's time to start creating your own project. In this example, we will create the out-of-box demo project (which is a binary counter) from scratch. The project source is available in [Resource](#resource) below just for your reference.
+
+Firstly, start Efinity Software.
 
 ### Creating New Project
 Click ***File*** > ***Create Project***. 
