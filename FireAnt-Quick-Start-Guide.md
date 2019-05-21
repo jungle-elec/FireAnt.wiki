@@ -49,7 +49,7 @@ FireAnt is an affordable USB thumb size breakout board. Empowering by Efinix Tri
 
 ### Pinout Diagram
 
-<img src="https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/FireAnt_PinoutDiagram.png" width="500">
+<img src="https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/FireAnt_PinoutDiagram.png" width="500">
 
 ## Getting Start
 
