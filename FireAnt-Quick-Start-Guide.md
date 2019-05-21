@@ -108,7 +108,7 @@ Before start coding, we would like to first declare the peripherals and modules 
 #### Importing from Existing XML File
 We've prepared a XML file to declare necessary GPIO and peripherals for FireAnt. Download _counter.peri.xml_ in [Resource](#resource) below. To import existing xml file _counter.peri.xml_, simply copy the file to the project folder. (i.e. _$EFINITY_HOME/project/<custom_project>/_). Efinity Software will read and modify the XML file for the project when Efinity Interface Designer started from graphical interface of IDE.
 
-> Note that editing the XML file is an advanced method to declaring peripherals. Any incorrect declaration will lead to synthesize failure. We import from existing XML file in this example because of ease of demonstration. You are advised to create or modify these peripherals and modules in ***Efinity Interface Designer*** only.
+> Note that editing the XML file is an advanced method to declaring peripherals. Any incorrect declaration will lead to synthesize failure. We import from existing XML file in this example because of ease of demonstration. You are advised to create or modify these peripherals and modules in ***Efinity Interface Designer*** only. For further details, please refer to [Trion Interface User Guide](Trion-Interface-User-Guide).
 
 #### Step 1
 Copy _counter.peri.xml_ from your download directory to the project folder.
