@@ -61,17 +61,17 @@ Connect the FireAnt to PC using micro-USB cable. Open ***Efinity Programmer*** a
 ![programming-device-step1-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/zadig-installation-step6.JPG)
 
 ### Programming Device
-Download [blinky.hex](https://github.com/tommy-leung/FireAnt/blob/master/examples/blinky/outflow/blinky.hex) as an example. Click on ***Select Image File*** button [[https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/efinity-programmer-select-image-file.JPG|alt=efinity-programmer-select-image-file]] next to ***Image*** text box. 
+Download [blinky.hex](https://github.com/tommy-leung/FireAnt/raw/master/examples/blinky/outflow/blinky.hex) as an example. Click on ***Select Image File*** button [[https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/efinity-programmer-select-image-file.JPG|alt=efinity-programmer-select-image-file]] next to ***Image*** text box. 
 
-![programming-device-step1-1](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/programming-device-step1-1.JPG)
+![programming-device-step1-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/programming-device-step1-1.JPG)
 
 Locate and choose _blinky.hex_ in your download directory, then click ***Open***. When return to Efinity Programmer. Tap on ***Start Program*** button to begin programming.
 
-![programming-device-step1-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/programming-device-step1-2.JPG)
+![programming-device-step1-2](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/programming-device-step1-2.JPG)
 
 The programming process last for less than 1 minute. When it completes, the FireAnt resets and reload with the freshly downloaded image automatically as shown below.
 
-![blinky](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/blinky.gif)
+![blinky](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/blinky.gif)
 
 You are now able to download custom bitstream onto your FireAnt. Project *blinky* can be found in [Resource](#resource) below for your reference.
 
@@ -81,24 +81,24 @@ It's time to try creating your own project. In this example, we will create the 
 ### Creating New Project
 Click ***File*** > ***Create Project***. 
 
-![creating-new-project-step1-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/creating-new-project-step1-1.JPG)
+![creating-new-project-step1-2](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-new-project-step1-1.JPG)
 
 Keep the default project directory and change the name to _counter_. Then click ***OK***.
 
-![creating-new-project-step1-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/creating-new-project-step1-2.JPG)
+![creating-new-project-step1-2](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-new-project-step1-2.JPG)
 
 A blank project is created. You can now add various designs into the project.
 
 ### Creating New Design File (Verilog)
 In the project viewer, right click on the ***Design*** group. Choose ***Create***.
 
-![creating-new-design-file-step1-1](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/creating-new-design-file-step1-1.JPG)
+![creating-new-design-file-step1-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-new-design-file-step1-1.JPG)
 
 Input *counter* for the file name. Then click ***OK***. The verilog design file (counter.v) is created under the project. Double-click on ***counter.v*** to start code editor.
 
-![creating-new-design-file-step1-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/creating-new-design-file-step1-2.JPG)
+![creating-new-design-file-step1-2](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-new-design-file-step1-2.JPG)
 
-![creating-new-design-file-step1-3](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/creating-new-design-file-step1-3.JPG)
+![creating-new-design-file-step1-3](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-new-design-file-step1-3.JPG)
 
 ### Declaring Peripheral
 Before start coding, we would like to first declare the peripherals and modules such as GPIO/GPIO Bus, internal oscillator and Phase Locked Loop (PLL). 
@@ -110,21 +110,21 @@ We've prepared a XML file to declare necessary GPIO and peripherals for FireAnt.
 
 #### Step 1
 Copy _counter.peri.xml_ from your download directory to the project folder.
-![importing-from-existing-xml-file-step1-1](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/importing-from-existing-xml-file-step1-1.JPG)
+![importing-from-existing-xml-file-step1-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/importing-from-existing-xml-file-step1-1.JPG)
 
 #### Step 2
 In Efinity Software GUI, start Interface Designer.
-![importing-from-existing-xml-file-step2-1](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/importing-from-existing-xml-file-step2-1.JPG)
+![importing-from-existing-xml-file-step2-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/importing-from-existing-xml-file-step2-1.JPG)
 
 #### Step 3
 3.1 Click ***Check Design***
-![importing-from-existing-xml-file-step3-1](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/importing-from-existing-xml-file-step3-1.JPG)
+![importing-from-existing-xml-file-step3-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/importing-from-existing-xml-file-step3-1.JPG)
 
 3.2 Click ***Generate Efinity Constraint Files***
-![importing-from-existing-xml-file-step3-2](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/importing-from-existing-xml-file-step3-2.JPG)
+![importing-from-existing-xml-file-step3-2](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/importing-from-existing-xml-file-step3-2.JPG)
 
 3.3 Click ***Generate Report***
-![importing-from-existing-xml-file-step3-3](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/importing-from-existing-xml-file-step3-3.JPG)
+![importing-from-existing-xml-file-step3-3](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/importing-from-existing-xml-file-step3-3.JPG)
 
 Close Efinity Interface Designer if not issue found.
 
@@ -229,11 +229,11 @@ endmodule
 ### Automated Flow to Generate Bitstream
 After writing the HDL and before generating bitstream, we have to synthesize our design and perform placement & routing. (We skip simulation to verify model behavior in this example). Efinity Software offers an automated flow control to run all process in 1-click. Just make sure the ***Toggle Automated*** button (top right hand corner of dashboard) is ON as below, then click the ***Synthesis*** (leftmost) button.
 
-![automated-flow-to-generate-bitstream-step1-1.png](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/automated-flow-to-generate-bitstream-step1-1.png)
+![automated-flow-to-generate-bitstream-step1-1.png](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/automated-flow-to-generate-bitstream-step1-1.png)
 
 The automated process takes around 1-2 minutes (depending on design). When the process completed, a green tick appears on top right hand corner of corresponding button. If the process failed, a red cross will show up.
 
-![automated-flow-to-generate-bitstream-step1-2.png](https://github.com/tommy-leung/FireAnt/blob/master/img/wiki/automated-flow-to-generate-bitstream-step1-2.png)
+![automated-flow-to-generate-bitstream-step1-2.png](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/automated-flow-to-generate-bitstream-step1-2.png)
 
 The generated bitstream file is stored in _$EFINITY_HOME/project/counter/outflow/counter.hex_.
 
@@ -244,11 +244,11 @@ Follow the instruction in [Programming Device](#programming-device) guide to dow
 ## Resource
 _Examples in compressed folder below consist of both source code and hex bitstream._
 
-- [blinky.zip](https://github.com/tommy-leung/FireAnt/blob/master/examples/blinky.zip) - Project source for the [Programming Device](#programming-device) example.
-- [blinky.hex](https://github.com/tommy-leung/FireAnt/blob/master/examples/blinky/outflow/blinky.hex) - Image for project *blinky*.
-- [counter.zip](https://github.com/tommy-leung/FireAnt/blob/master/examples/counter.zip) - Project source for the [Create your own Project](#create-your-own-project) example.
-- [counter.peri.xml](https://github.com/tommy-leung/FireAnt/blob/master/examples/counter/counter.peri.xml) - Peripheral declaration file for project counter.
-- [FireAnt.peri.xml](https://github.com/tommy-leung/FireAnt/blob/master/examples/FireAnt.peri.xml) - FireAnt Peripheral used in Efinity Interface Designer. See [Declaring Peripheral](#declaring-peripheral) for instruction.
+- [blinky.zip](https://github.com/tommy-leung/FireAnt/raw/master/examples/blinky.zip) - Project source for the [Programming Device](#programming-device) example.
+- [blinky.hex](https://github.com/tommy-leung/FireAnt/raw/master/examples/blinky/outflow/blinky.hex) - Image for project *blinky*.
+- [counter.zip](https://github.com/tommy-leung/FireAnt/raw/master/examples/counter.zip) - Project source for the [Create your own Project](#create-your-own-project) example.
+- [counter.peri.xml](https://github.com/tommy-leung/FireAnt/raw/master/examples/counter/counter.peri.xml) - Peripheral declaration file for project counter.
+- [FireAnt.peri.xml](https://github.com/tommy-leung/FireAnt/raw/master/examples/FireAnt.peri.xml) - FireAnt Peripheral used in Efinity Interface Designer. See [Declaring Peripheral](#declaring-peripheral) for instruction.
 
 
 ## Activity Log
