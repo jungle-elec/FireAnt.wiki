@@ -150,7 +150,7 @@ input pll_inst1_LOCKED;
 input pll_inst1_CLKOUT0;
 
 wire clk_50m;
-wire clk_50;
+wire clk_380;
 wire counter_2ms;
 wire counter_2ms_posedge;
 wire counter_msb;
