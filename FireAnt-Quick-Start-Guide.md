@@ -251,3 +251,4 @@ _Examples in compressed folder below consist of both source code and hex bitstre
 
 
 ## Activity Log
+- May 10, 2019 - Initial Release
