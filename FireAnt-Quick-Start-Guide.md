@@ -1,6 +1,7 @@
 ## Introduction to FireAnt
 FireAnt is an affordable USB thumb size breakout board. Empowering by Efinix Trion T8, FireAnt is ready to go with a PC and no extra components. Breadboard friendly design allows a fast application deployment with sensors, peripherals or other interfaces. It comes with header pre-soldered or unsoldered version for quicker hands-on prototyping. It is also an ideal platform for manufacturers and digital design students to engage projects with new Efinix platform.
 
+
 ## Table of Content
 * [Introduction to FireAnt](#introduction-to-fireant)
 * [Features and Specification](#features-and-specification)
@@ -20,7 +21,6 @@ FireAnt is an affordable USB thumb size breakout board. Empowering by Efinix Tri
 * [Resource](#resource)
 * [Activity Log](#activity-log)
 
----
 
 ## Features and Specification
 
