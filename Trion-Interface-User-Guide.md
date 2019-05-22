@@ -1,5 +1,15 @@
 * GPIO Interface
 
+T4/T8 FPGAs have simple I/O interface with logic and a buffer. The GPIO support the 3.3 V LVTTL and 1.8 V, 2.5 V, and 3.3 V LVCMOS I/O standards. The GPIOs are grouped into banks. Each bank has its own VCCIO that sets the bank voltage
+for the I/O standard. Each GPIO consists of I/O logic and an I/O buffer. I/O logic connects the core logic to the I/O buffers. I/O buffers are located at the periphery of the device.
+
+The I/O logic comprises three blocks:
+- Input register—Capture interface signals from the I/O before being transferred to the core logic
+- Output register—Register signals from the core logic before being transferred to the I/O buffers
+- Output enable register—Enable and disable the I/O buffers when I/O used as output
+
+The Trion I/O buffer supports weak pull-up mode, weak pull-down mode, and the input I/O buffer supports a Schmitt trigger mode. The output I/O buffer has four settings for programmable drive strength as well as an option to enable or disable the slew rate. Turn on the Enable Slew Rate option in the Efinity® Interface Designer for a slow slew rate; turn the option off for a fast slew rate. When the I/O buffer is disabled, the output value is tristated. By default, unused GPIO pins are tristated and configured in weak pull-up mode.
+
 * Oscillator Block
 ** Oscillator
 The T4/T8 has 1 low-frequency oscillator tailored for low-power operation. The oscillator runs at nominal frequency of 10 kHz. Designers can use the oscillator to perform always-on functions with the lowest power possible. Its output clock is available to the GCLK network.
