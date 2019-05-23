@@ -9,7 +9,15 @@
 ## GPIO Interface
 
 ### GPIO Block
-GPIO block defines the functionality of the GPIO pins. The mode selected determines the GPIO capabilities and configuration. There are five GPIO modes which are _input_, _output_, _inout_ _clkout_ and none 
+GPIO block defines the functionality of the GPIO pins. The mode selected determines the GPIO capabilities and configuration. There are five GPIO modes which are _input_, _output_, _inout_, _clkout_ and _none_.
+
+#### Step 1
+To create new GPIO block, right click on _GPIO_ in the Designer Explorer and then click _Create Block_.
+![creating-gpio-block-step1-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-gpio-block-step1-1.JPG)
+
+#### Step 2
+Specify the instance name
+
 
 T4/T8 FPGAs have simple I/O interface with logic and a buffer. The GPIO support the 3.3 V LVTTL and 1.8 V, 2.5 V, and 3.3 V LVCMOS I/O standards. The GPIOs are grouped into banks. Each bank has its own VCCIO that sets the bank voltage
 for the I/O standard. Each GPIO consists of I/O logic and an I/O buffer. I/O logic connects the core logic to the I/O buffers. I/O buffers are located at the periphery of the device.
