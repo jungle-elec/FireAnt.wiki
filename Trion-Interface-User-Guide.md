@@ -152,12 +152,40 @@ where:
 | Output divider | 2, 4, 8, 16, 32, 64, 128, 256 | Output divider (independent clock output) |
 
 ### Using Simple PLL Clock
+We set 50 MHz clock output with 33.33MHz reference clock in as example below: 
+
 #### Step 1
 To use the Simple PLL clock, right click on _PLL_ in the Designer Explorer and then click _Create Block_.
 
 ![creating-pll-block-step1-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-pll-block-step1-1.JPG)
+xa
 
 #### Step 2
+Specify the property in _Block Editor_ as below:
+
+| Property | Value | Notes |
+| --- | --- | --- |
+| Instance Name | PLL_INST_1 | Any name |
+| PLL Resource | PLL_0 | Only choice |
+| Reset Pin Name | PLL_RSTN | The _Reset Pin Name_ must match the top level RTL design |
+| Locked Pin Name | PLL_LOCKED | The _Locked Pin Name_ must match the top level RTL design |
+| Reference Clock Frequency (MHz) | 33.33 |  |
+| Multiplier (M) | 24 |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+
+
+#### 
+Create a GPIO block with following settings
+- Mode: Input 
+- Pin Name: (Same as PLL)
+- Connection Type: alternative
+
+For instruction to create a GPIO Block. Refer to [GPIO Block](#gpio-block).
+
 1 Add a GPIO block.
 2 Enter the instance name.
 3 Choose input as the mode.
