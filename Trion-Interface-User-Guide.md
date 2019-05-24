@@ -7,7 +7,6 @@
     * [Clock Output Mode](#clock-output-mode)
     * [None](#none)
   * [GPIO Bus Block](#gpio-bus-block)
-  * [Resource Assigner Table](#resource-assigner-table)
 * [Oscillator Block](#oscillator-block)
 * [Simple PLL Clock](#simple-pll-clock)
 
@@ -23,13 +22,29 @@ To create new GPIO block, right click on _GPIO_ in the Designer Explorer and the
 ![creating-gpio-block-step1-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-gpio-block-step1-1.JPG)
 
 #### Step 2
-Specify the instance name, then ***PRESS ENTER*** to activate (you can validate the changes on _Block Summary_ next to _Block Editor_ before and after pressing ENTER. Next define the GPIO modes. There are five GPIO modes which are _input_, _output_, _inout_, _clkout_ and _none_:
+Specify the instance name, then ***PRESS ENTER*** to activate (you can validate the changes on _Block Summary_ next to _Block Editor_ before and after pressing ENTER. Next open _Resource Assigner_ to assign a resource for the signal.
+
+![creating-gpio-block-step2-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-gpio-block-step2-1.JPG)
+
+The _Resource Assigner_ provides a table view of all GPIO resources in your chosen FPGA and information about them, such as whether they are used, the I/O bank, pad, and package pin, and the instance assigned to the resource.
+
+To assign a resource:
+
+1. Select an unused resource.
+2. Click _Assign Resource_ Button
+
+> Note: If the block you selected has a resource assigned, the software highlights it in the table. Before you can assign a new resource, click Clear Assigned Resource to remove the setting.
+
+![creating-gpio-block-step2-2](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-gpio-block-step2-2.JPG)
+
+#### Step 3
+Next define the GPIO modes. There are five GPIO modes which are _input_, _output_, _inout_, _clkout_ and _none_:
 
 ##### _Input_ Mode
 Use _Input_ mode for input signals.
 
 * ***Pin Name***: The _Pin Name_ must match the top level RTL design.
-* ***Connection Type***: Indicate whether you want to use the normal or alternate pin function. (This option only applies to pins that have alternate functions. Refer to the data sheet for your FPGA for pin information.) For example, FireAnt uses GPIOL_20 as reference clock input. In this case, set the connection type to alternative when specifying your PLL instance.
+* ***Connection Type***: Indicate whether you want to use the normal or alternate pin function. (This option only applies to pins that have alternate functions. Refer to the data sheet for your FPGA for pin information.) For example, FireAnt uses GPIOL_20 as PLL reference clock input. In this case, set the connection type to alternative when specifying your PLL instance.
 * ***Register Option***: Choose whether the input is registered. If you enable the register option, you must also define the input clock.
 * ***Pull Option***: Choose a weak pullup, pulldown, or none.
 * ***Enable Schmitt Trigger***: Optionally enable a Schmitt trigger.
@@ -67,21 +82,29 @@ Use _clkout_ mode for clock output signals. You do not need to name the pin, but
 ##### _None_
 Use _none_ for unused signals. Specify whether the unused signal should have a weak pullup (default) or pulldown.
 
+### GPIO Bus
 
-The I/O logic comprises three blocks:
-- Input register—Capture interface signals from the I/O before being transferred to the core logic
-- Output register—Register signals from the core logic before being transferred to the I/O buffers
-- Output enable register—Enable and disable the I/O buffers when I/O used as output
-
-The Trion I/O buffer supports weak pull-up mode, weak pull-down mode, and the input I/O buffer supports a Schmitt trigger mode. The output I/O buffer has four settings for programmable drive strength as well as an option to enable or disable the slew rate. Turn on the Enable Slew Rate option in the Efinity® Interface Designer for a slow slew rate; turn the option off for a fast slew rate. When the I/O buffer is disabled, the output value is tristated. By default, unused GPIO pins are tristated and configured in weak pull-up mode.
 
 ## Oscillator Block
-** Oscillator
-The T4/T8 has 1 low-frequency oscillator tailored for low-power operation. The oscillator runs at nominal frequency of 10 kHz. Designers can use the oscillator to perform always-on functions with the lowest power possible. Its output clock is available to the GCLK network.
+### Oscillator
+FireAnt has 1 low-frequency oscillator tailored for low-power operation. The oscillator runs at nominal frequency of 10 kHz. Designers can use the oscillator to perform always-on functions with the lowest power possible. Its output clock is available to the GCLK network.
 
-** Using the Oscillator Block
+### Using the Oscillator Block
 
-To use the oscillator, specify the instance name. Choose the resource and the clock pin name
+#### Step 1
+To use the oscillator, right click on _Oscillator_ in the Designer Explorer and then click _Create Block_.
+
+![creating-oscillator-block-step1-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-oscillator-block-step1-1.JPG)
+
+#### Step 2
+Specify the property in _Block Editor_:
+
+* ***Instance Name***: Any name.
+* ***Oscillator Resource***: Only _OSC_0_ is available for FireAnt (Trion T8).
+* ***Pin Name***: The _Pin Name_ must match the top level RTL design.
+
+![creating-oscillator-block-step2-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-oscillator-block-step2-1.JPG)
+
 
 ## Simple PLL Clock
 ** About the Simple PLL Interface
