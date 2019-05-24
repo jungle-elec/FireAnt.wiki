@@ -92,6 +92,37 @@ Use _none_ for unused signals. Specify whether the unused signal should have a w
 
 
 ### GPIO Bus
+The GPIO bus is an easy way to add a group of GPIO blocks and make settings for the signal group.
+
+#### Step 1
+To create a GPIO Bus, right click on _GPIO_ in the Designer Explorer and then click _Create GPIO Bus_.
+
+![creating-gpio-bus-step1-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-gpio-bus-step1-1.JPG)
+
+#### Step 2
+Specify a bus _Name_, the bus _Width_, and the _Mode_ (input, output, or inout) and click _Next_.
+![creating-gpio-bus-step2-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-gpio-bus-step2-1.JPG)
+
+#### Step 3
+The wizard displays options for _Input_, _Output_, or _Inout_, depending on the mode you selected. Refer to the [GPIO Block](#gpio-block) for a description of these options. Make your selections and click _Next_.
+
+![creating-gpio-bus-step3-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-gpio-bus-step3-1.JPG)
+
+![creating-gpio-bus-step3-2](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-gpio-bus-step3-2.JPG)
+
+![creating-gpio-bus-step3-3](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-gpio-bus-step3-3.JPG)
+
+#### Step 4
+Review the bus properties and click _Finish_. The software adds the new bus under GPIO.
+
+![creating-gpio-bus-step4-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-gpio-bus-step4-1.JPG)
+
+#### Step 5
+After you create a bus, you can make additional settings for each signal.
+
+1. Expand **GPIO** > **<bus name>.
+2. Make any block-specific settings in the _Block Editor_.
+3. Assign a resource for the signal using the _Resource Assigner_.
 
 > Remember to _Check Design_ and _Generate Efinity Constraint File_ every time you change settings in Efinity Interface Designer.
 
@@ -199,18 +230,3 @@ For instruction to create a GPIO Block. Refer to [GPIO Block](#gpio-block).
 ![creating-pll-block-step3-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-pll-block-step3-1.JPG)
 
 > Remember to _Check Design_ and _Generate Efinity Constraint File_ every time you change settings in Efinity Interface Designer.
-
-1 Add a GPIO block.
-2 Enter the instance name.
-3 Choose input as the mode.
-4 Choose alternate as the connection type.
-5 In the Resource Assigner, assign it to the resource shown in the summary.
-- Specify general settings such as the PLL resource, reset pin name, and locked pin name.
-- Under VCO Frequency, specify the reference clock frequency, multiplier, and predivider. The software calculates and displays the resulting VCO frequency. If the VCO is
-outside of the allowed range, it displays in red.
-- Under PLL Frequency, choose the post divider. The software calculates and displays the
-PLL frequency.
-- The simple PLL has three output clocks. Enable the output clocks you want to use,
-and specify the clock name and output divider. The software calculates and displays the
-resulting output frequency.
-
