@@ -1,15 +1,21 @@
 ## Table of Content
 * [GPIO Interface](#gpio-interface)
   * [GPIO Block](#gpio-block)
+    * [Input Mode](#input-mode)
+    * [Output Mode](#output-mode)
+    * [Inout Mode](#inout-mode)
+    * [Clock Output Mode](#clock-output-mode)
+    * [None](#none)
   * [GPIO Bus Block](#gpio-bus-block)
   * [Resource Assigner Table](#resource-assigner-table)
 * [Oscillator Block](#oscillator-block)
 * [Simple PLL Clock](#simple-pll-clock)
 
 ## GPIO Interface
+Trion T8 FPGAs have simple I/O interface with logic and a buffer. The GPIOs support the 3.3V LVTTL and 1.8V, 2.5V, 3.3V LVCMOS I/O standards. These GPIOs are grouped into banks with separate bank voltage V<sub>CCIO</sub> for different I/O standards. For simplicity, FireAnt has bonded all banks to 3.3V. Each GPIO consists of I/O logic and I/O buffer. I/O logic connects the core logic to the I/O buffers. I/O buffers are located at the periphery of the device.
 
 ### GPIO Block
-GPIO block defines the functionality of the GPIO pins. The mode selected determines the GPIO capabilities and configuration. There are five GPIO modes which are _input_, _output_, _inout_, _clkout_ and _none_.
+GPIO block defines the functionality of the GPIO pins. The mode selected determines the GPIO capabilities and configuration. 
 
 #### Step 1
 To create new GPIO block, right click on _GPIO_ in the Designer Explorer and then click _Create Block_.
@@ -17,11 +23,30 @@ To create new GPIO block, right click on _GPIO_ in the Designer Explorer and the
 ![creating-gpio-block-step1-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-gpio-block-step1-1.JPG)
 
 #### Step 2
-Specify the instance name
+Specify the instance name, then ***PRESS ENTER*** to activate (you can validate the changes on _Block Summary_ next to _Block Editor_ before and after pressing ENTER. Next define the GPIO modes. There are five GPIO modes which are _input_, _output_, _inout_, _clkout_ and _none_:
+
+##### _Input_ Mode
+Use _Input mode_ for input signals.
+
+* ***Pin Name***: The _Pin Name_ must match the top level module declaration.
+* ***Connection Type***: Indicate whether you want to use the normal or alternate pin function. (This option only applies to pins that have alternate functions. Refer to the data sheet for your FPGA for pin information.) For example, FireAnt uses GPIOL_20 as reference clock input. In this case, set the connection type to alternative when specifying your PLL instance.
+* ***Register Option***: Choose whether the input is registered. If you enable the register option, you must also define the input clock.
+* ***Pull Option***: Choose a weak pullup, pulldown, or none.
+* ***Enable Schmitt Trigger***: Optionally enable a Schmitt trigger.
+##### _Output_ Mode
+Use _Output mode_ for output signals.
+
+* ***Constant Output***: Choose "**1**" for V<sub>CC</sub> or "**0**" for GND. Otherwise, leave this option as none.
+* ***Register Option***: Choose whether the output is registered or has an inverted register. If you enable the register option, you must also define an output clock.
+* ***Drive Strength***: Choose the drive strength. (1-weakest, 4-strongest)
+Enable Slew Rate—Optionally enable slew rate.
+##### _Inout_ Mode
+
+##### _Clock Output_ Mode
+
+##### _None_
 
 
-T4/T8 FPGAs have simple I/O interface with logic and a buffer. The GPIO support the 3.3 V LVTTL and 1.8 V, 2.5 V, and 3.3 V LVCMOS I/O standards. The GPIOs are grouped into banks. Each bank has its own VCCIO that sets the bank voltage
-for the I/O standard. Each GPIO consists of I/O logic and an I/O buffer. I/O logic connects the core logic to the I/O buffers. I/O buffers are located at the periphery of the device.
 
 The I/O logic comprises three blocks:
 - Input register—Capture interface signals from the I/O before being transferred to the core logic
