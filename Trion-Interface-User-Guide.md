@@ -158,7 +158,6 @@ We set 50 MHz clock output with 33.33MHz reference clock in as example below:
 To use the Simple PLL clock, right click on _PLL_ in the Designer Explorer and then click _Create Block_.
 
 ![creating-pll-block-step1-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-pll-block-step1-1.JPG)
-xa
 
 #### Step 2
 Specify the property in _Block Editor_ as below:
@@ -166,25 +165,33 @@ Specify the property in _Block Editor_ as below:
 | Property | Value | Notes |
 | --- | --- | --- |
 | Instance Name | PLL_INST_1 | Any name |
-| PLL Resource | PLL_0 | Only choice |
+| PLL Resource | PLL_0 | Only one option |
 | Reset Pin Name | PLL_RSTN | The _Reset Pin Name_ must match the top level RTL design |
 | Locked Pin Name | PLL_LOCKED | The _Locked Pin Name_ must match the top level RTL design |
 | Reference Clock Frequency (MHz) | 33.33 |  |
 | Multiplier (M) | 24 |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| Pre Divider (N) | 1 |  |
+| Post Divider (D) | 1 |  |
+| Enable Output Clock 0 | Checked |  |
+| Output Clock 0 Pin Name | PLL_CLKOUT | The _Output Clock 0 Pin Name_ must match the top level RTL design |
+| Output Clock 0 Output Divider | 16 |  |
+| Enable Output Clock 1 | Un-checked |  |
+| Enable Output Clock 2 | Un-checked |  |
 
+![creating-pll-block-step2-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-pll-block-step2-1.JPG)
 
-
-#### 
-Create a GPIO block with following settings
+#### Step 3
+Create a GPIO block and assign **GPIOL_20** to the block, config the settings as below:
+- Instance Name: PLL_INST_1_CLKIN (or any name)
 - Mode: Input 
-- Pin Name: (Same as PLL)
+- Pin Name: PLL_INST_1_CLKIN
 - Connection Type: alternative
 
 For instruction to create a GPIO Block. Refer to [GPIO Block](#gpio-block).
+
+![creating-pll-block-step3-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-pll-block-step3-1.JPG)
+
+**Remember to _Check Design_ and _Generate Efinity Constraint File_ every time you change settings in Efinity Interface Designer.**
 
 1 Add a GPIO block.
 2 Enter the instance name.
