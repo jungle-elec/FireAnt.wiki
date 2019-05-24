@@ -26,16 +26,18 @@ To create new GPIO block, right click on _GPIO_ in the Designer Explorer and the
 Specify the instance name, then ***PRESS ENTER*** to activate (you can validate the changes on _Block Summary_ next to _Block Editor_ before and after pressing ENTER. Next define the GPIO modes. There are five GPIO modes which are _input_, _output_, _inout_, _clkout_ and _none_:
 
 ##### _Input_ Mode
-Use _Input mode_ for input signals.
+Use _Input_ mode for input signals.
 
-* ***Pin Name***: The _Pin Name_ must match the top level module declaration.
+* ***Pin Name***: The _Pin Name_ must match the top level RTL design.
 * ***Connection Type***: Indicate whether you want to use the normal or alternate pin function. (This option only applies to pins that have alternate functions. Refer to the data sheet for your FPGA for pin information.) For example, FireAnt uses GPIOL_20 as reference clock input. In this case, set the connection type to alternative when specifying your PLL instance.
 * ***Register Option***: Choose whether the input is registered. If you enable the register option, you must also define the input clock.
 * ***Pull Option***: Choose a weak pullup, pulldown, or none.
 * ***Enable Schmitt Trigger***: Optionally enable a Schmitt trigger.
-##### _Output_ Mode
-Use _Output mode_ for output signals.
 
+##### _Output_ Mode
+Use _output_ mode for output signals.
+
+* ***Pin Name***: The _Pin Name_ must match the top level RTL design.
 * ***Constant Output***: Choose "**1**" for V<sub>CC</sub> or "**0**" for GND. Otherwise, leave this option as none.
 * ***Register Option***: Choose whether the output is registered or has an inverted register. If you enable the register option, you must also define an output clock.
 * ***Drive Strength***: Choose the drive strength.
@@ -50,12 +52,20 @@ Use _Output mode_ for output signals.
 Junction Temperature T<sub>J</sub> = 25 <sup>o</sup>C, V<sub>CCIO</sub> = 3.3V, power supply at nominal voltage.
 
 * ***Enable Slew Rate***: Optionally enable slew rate.
+
 ##### _Inout_ Mode
+Use _inout_ mode for bidirectional signals.
+
+* Input / Output: Inout mode has the same options for the input and output as the input and output modes.
+* Output Enable: Inout mode also has an output enable signal (optionally registered) to enable or disable the output buffer
+  * ***Pin Name***: The _Pin Name_ must match the top level RTL design. Setting the output enable signal to high “***1***” in your RTL design enables the output buffer.
+  * ***Register Option***: Choose whether the _Output Enable_ signal is registered. If you enable the register option, you must also define an output clock.
 
 ##### _Clock Output_ Mode
+Use _clkout_ mode for clock output signals. You do not need to name the pin, but you do need to choose the clock to be an output.
 
 ##### _None_
-
+Use _none_ for unused signals. Specify whether the unused signal should have a weak pullup (default) or pulldown.
 
 
 The I/O logic comprises three blocks:
