@@ -38,8 +38,18 @@ Use _Output mode_ for output signals.
 
 * ***Constant Output***: Choose "**1**" for V<sub>CC</sub> or "**0**" for GND. Otherwise, leave this option as none.
 * ***Register Option***: Choose whether the output is registered or has an inverted register. If you enable the register option, you must also define an output clock.
-* ***Drive Strength***: Choose the drive strength. (1-weakest, 4-strongest)
-Enable Slew Rate—Optionally enable slew rate.
+* ***Drive Strength***: Choose the drive strength.
+
+| Drive Strength | I<sub>OH</sub> (mA) | I<sub>OL</sub> (mA) |
+| :---: | :---: | :---: |
+| 1 | 14.4 | 8.0 |
+| 2 | 19.1 | 10.5 |
+| 3 | 23.9 | 13.3 |
+| 4 | 28.7 | 15.8 |
+
+Junction Temperature T<sub>J</sub> = 25 <sup>o</sup>C, V<sub>CCIO</sub> = 3.3V, power supply at nominal voltage.
+
+* ***Enable Slew Rate***: Optionally enable slew rate.
 ##### _Inout_ Mode
 
 ##### _Clock Output_ Mode
