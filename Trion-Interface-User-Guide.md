@@ -120,7 +120,7 @@ Review the bus properties and click _Finish_. The software adds the new bus unde
 #### Step 5
 After you create a bus, you can make additional settings for each signal.
 
-1. Expand **GPIO** > **<bus name>.
+1. Expand **GPIO** > **&lt;bus name>**.
 2. Make any block-specific settings in the _Block Editor_.
 3. Assign a resource for the signal using the _Resource Assigner_.
 
