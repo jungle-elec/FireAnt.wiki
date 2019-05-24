@@ -88,7 +88,12 @@ Use _clkout_ mode for clock output signals. You do not need to name the pin, but
 ##### _None_
 Use _none_ for unused signals. Specify whether the unused signal should have a weak pullup (default) or pulldown.
 
+> Remember to _Check Design_ and _Generate Efinity Constraint File_ every time you change settings in Efinity Interface Designer.
+
+
 ### GPIO Bus
+
+> Remember to _Check Design_ and _Generate Efinity Constraint File_ every time you change settings in Efinity Interface Designer.
 
 
 ## Oscillator Block
@@ -110,6 +115,8 @@ Specify the property in _Block Editor_:
 * ***Pin Name***: The _Pin Name_ must match the top level RTL design.
 
 ![creating-oscillator-block-step2-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-oscillator-block-step2-1.JPG)
+
+> Remember to _Check Design_ and _Generate Efinity Constraint File_ every time you change settings in Efinity Interface Designer.
 
 
 ## Simple PLL Clock
