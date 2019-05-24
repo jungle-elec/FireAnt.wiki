@@ -13,6 +13,7 @@ GPIO block defines the functionality of the GPIO pins. The mode selected determi
 
 #### Step 1
 To create new GPIO block, right click on _GPIO_ in the Designer Explorer and then click _Create Block_.
+
 ![creating-gpio-block-step1-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-gpio-block-step1-1.JPG)
 
 #### Step 2
