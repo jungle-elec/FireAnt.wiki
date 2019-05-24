@@ -8,7 +8,13 @@
     * [None](#none)
   * [GPIO Bus Block](#gpio-bus-block)
 * [Oscillator Block](#oscillator-block)
+  * [About Oscillator](#about-oscillator)
+  * [Using the Oscillator Block](#using-the-oscillator-block)
 * [Simple PLL Clock](#simple-pll-clock)
+  * [About the Simple PLL Inteface](#about-the-simple-pll-interface)
+  * [PLL Pins](#pll-pins)
+  * [PLL Settings](#pll-settings)
+  * [Using Simple PLL clock](#using-simple-pll-clock)
 
 ## GPIO Interface
 Trion T8 FPGAs have simple I/O interface with logic and a buffer. The GPIOs support the 3.3V LVTTL and 1.8V, 2.5V, 3.3V LVCMOS I/O standards. These GPIOs are grouped into banks with separate bank voltage V<sub>CCIO</sub> for different I/O standards. For simplicity, FireAnt has bonded all banks to 3.3V. Each GPIO consists of I/O logic and I/O buffer. I/O logic connects the core logic to the I/O buffers. I/O buffers are located at the periphery of the device.
@@ -86,7 +92,7 @@ Use _none_ for unused signals. Specify whether the unused signal should have a w
 
 
 ## Oscillator Block
-### Oscillator
+### About Oscillator
 FireAnt has one low-frequency oscillator tailored for low-power operation. The oscillator runs at nominal frequency of 10 kHz. Designers can use the oscillator to perform always-on functions with the lowest power possible. Its output clock is available to the GCLK network.
 
 ### Using the Oscillator Block
@@ -138,8 +144,20 @@ where:
 | LOCKED | Output | Goes high when PLL achieves lock; goes low when a loss of lock is detected. Connect this signal in your design to monitor the lock status. This signal is analog asynchronous. |
 
 ### PLL Settings
+| Setting | Allowed Values | Notes |
+| --- | --- | --- |
+| N counter | 1-15 (integer) | Pre-divider |
+| M counter | 1-255 (integer) | Multiplier |
+| O counter | 1, 2, 4, 8 | Post-divider |
+| Output divider | 2, 4, 8, 16, 32, 64, 128, 256 | Output divider (independent clock output) |
 
+### Using Simple PLL Clock
+#### Step 1
+To use the Simple PLL clock, right click on _PLL_ in the Designer Explorer and then click _Create Block_.
 
+![creating-pll-block-step1-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-pll-block-step1-1.JPG)
+
+#### Step 2
 1 Add a GPIO block.
 2 Enter the instance name.
 3 Choose input as the mode.
