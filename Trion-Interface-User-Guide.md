@@ -87,7 +87,7 @@ Use _none_ for unused signals. Specify whether the unused signal should have a w
 
 ## Oscillator Block
 ### Oscillator
-FireAnt has 1 low-frequency oscillator tailored for low-power operation. The oscillator runs at nominal frequency of 10 kHz. Designers can use the oscillator to perform always-on functions with the lowest power possible. Its output clock is available to the GCLK network.
+FireAnt has one low-frequency oscillator tailored for low-power operation. The oscillator runs at nominal frequency of 10 kHz. Designers can use the oscillator to perform always-on functions with the lowest power possible. Its output clock is available to the GCLK network.
 
 ### Using the Oscillator Block
 
@@ -107,22 +107,38 @@ Specify the property in _Block Editor_:
 
 
 ## Simple PLL Clock
-** About the Simple PLL Interface
-The T4/T8 has 1 PLL to synthesize clock frequencies. The PLL's reference clock input comes from a dedicated GPIO's alternate input pin. The PLL consists of a pre-divider counter (N counter), a feedback multiplier counter (M counter), post-divider counter (O counter), and an output divider per clock output.
+### About the Simple PLL Interface 
+Trion T8 has one Simple PLL to synthesize clock frequencies. The PLL's reference clock input comes from a dedicated GPIO's alternate input pin (FireAnt: GPIOL_20). The PLL consists of a pre-divider counter (N counter), a feedback multiplier counter (M counter), post-divider counter (O counter), and an output divider per clock output.
 
-The counter settings define the PLL output frequency:
-   FPFD = FIN / N
-   FVCO = FPFD x M
-   FOUT = FVCO / (O x Output divider)
+The counter settings defined the PLL output frequency:
+
+F<sub>PFD</sub> = F<sub>IN</sub> / N
+
+F<sub>VCO</sub> = F<sub>PFD</sub> x M
+
+F<sub>OUT</sub> = F<sub>VCO</sub> / (O x Output divider)
+
 where:
-- FVCO is the voltage control oscillator frequency
-- FOUT is the output clock frequency
-- FIN is the reference clock frequency
-- FPFD is the phase frequency detector input frequency
+- F<sub>VCO</sub> is the voltage control oscillator frequency
+- F<sub>OUT</sub> is the output clock frequency
+- F<sub>IN</sub> is the reference clock frequency
+- F<sub>PFD</sub> is the phase frequency detector input frequency
 
-> Note: The reference clock must be between 10 and 50 MHz.
-> The PFD input must be between 10 and 50 MHz.
-> The VCO frequency must be between 500 and 1,500 MHz.
+> Note: 
+> - The reference clock F<sub>IN</sub> must be between 10 and 50 MHz.
+> - The F<sub>PFD</sub> input must be between 10 and 50 MHz.
+> - The F<sub>VCO</sub> frequency must be between 500 and 1,500 MHz.
+
+### PLL Pins
+| Port | Direction | Description |
+| --- | :---: | --- |
+| CLKIN | Input | Reference clock. This port is also a GPIO pin; the GPIO pins' alternate function is configured as a reference clock. |
+| RSTN | Input | Active-low PLL reset signal. When asserted, this signal resets the PLL; when de-asserted, it enables the PLL. Connect this signal in your design to power up or reset the PLL. Assert the RSTN pin for a minimum pulse of 10 ns to reset the PLL. |
+| CLKOUT0 / CLKOUT1 / CLKOUT2 | Output | PLL output. The designer can route these signals as input clocks to the core's GCLK network. |
+| LOCKED | Output | Goes high when PLL achieves lock; goes low when a loss of lock is detected. Connect this signal in your design to monitor the lock status. This signal is analog asynchronous. |
+
+### PLL Settings
+
 
 1 Add a GPIO block.
 2 Enter the instance name.
