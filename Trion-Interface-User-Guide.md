@@ -191,7 +191,7 @@ For instruction to create a GPIO Block. Refer to [GPIO Block](#gpio-block).
 
 ![creating-pll-block-step3-1](https://github.com/tommy-leung/FireAnt/raw/master/img/wiki/creating-pll-block-step3-1.JPG)
 
-**Remember to _Check Design_ and _Generate Efinity Constraint File_ every time you change settings in Efinity Interface Designer.**
+> Remember to _Check Design_ and _Generate Efinity Constraint File_ every time you change settings in Efinity Interface Designer.
 
 1 Add a GPIO block.
 2 Enter the instance name.
