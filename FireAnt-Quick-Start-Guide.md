@@ -194,7 +194,7 @@ endmodule
 ```
 
 ### Declaring Peripheral
-Before start coding, we would like to first declare the peripherals and modules such as GPIO/GPIO Bus, internal oscillator and Phase Locked Loop (PLL). 
+The following section shows the instruction to declare the peripherals and modules such as GPIO/GPIO Bus, internal oscillator and Phase Locked Loop (PLL). 
 
 #### Importing from Existing XML File
 We've prepared a XML file to declare necessary GPIO and peripherals for FireAnt. Download [counter.peri.xml](https://github.com/tommy-leung/FireAnt/raw/master/examples/counter/counter.peri.xml). To import existing xml file _counter.peri.xml_, simply copy the file to the project folder. (i.e. _$EFINITY_HOME/project/<custom_project>/_). Efinity Software will read and modify the XML file for the project when Efinity Interface Designer started from graphical interface of IDE.
