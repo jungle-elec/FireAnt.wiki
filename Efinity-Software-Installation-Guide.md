@@ -140,7 +140,7 @@ Run the following script to install a shortcut in _Desktop_ directory. (i.e. ~/D
 #### Command Line Scripting Setup (for linux)
 To run the Efinity tools from command line scripting interface, environment variables must be setup. Go to your Efinity install directory and run the following command in the terminal console.
 ```
-source bin/setup.bat
+source bin/setup.sh
 ```
 Note that this will also update the local PATH variable to include the Efinity tools directory.
 
