@@ -33,7 +33,7 @@
   * [iVerlog](http://iverilog.icarus.com/)
 
 ## Download Required Software
-Each FireAnt owner will be provided an user account on [Efinix Support Center](https://www.efinixinc.com/support/login.php) for downloading Efinity Software, datasheets, manuals and other support documents. The login has Forget Password support if the user enters the wrong password. If you encounter any login issue, please contact fireant@xips.technology.
+Each FireAnt owner will be provided an user account on [Efinix Support Center](https://www.efinixinc.com/support/login.php) for downloading Efinity Software, datasheets, manuals and other support documents. The login has Forget Password support if the user enters the wrong password. If you encounter any login issue, please contact fireant@jungle-elec.com.
 
 
 ## Installation
